@@ -58,6 +58,10 @@ nav:
     - AI Actions:
         - AI Actions: ai_actions/ai_actions.md
         - Work with AI Actions: ai_actions/work_with_ai_actions.md
+    - Translations Hub:
+        - Translations Hub: translations_hub/translations_hub.md
+        - Work with bulk translations: translations_hub/bulk_translations.md
+        - Translation analytics: translations_hub/translation_analytics.md
     - Product catalog:
         - Product catalog: product_catalog/product_catalog.md
         - Quable integration: product_catalog/quable_integration.md

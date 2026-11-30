@@ -14,6 +14,8 @@ It makes it easier for you to provide, edit, and review translations.
 You can also translate your content translated automatically by using an external translation service.
 Automatic translation requires [configuration]([[= developer_doc =]]/multisite/translations_management/configure_translations_management) before you can use it.
 
+<***>Mention Translations Hub: to translate many content items at once, see [Work with bulk translations](../translations_hub/bulk_translations.md).</***>
+
 ## Add website languages
 
 You can only add translations in languages that have been set up in the **Admin** panel.
