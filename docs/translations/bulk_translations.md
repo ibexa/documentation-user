@@ -24,7 +24,7 @@ description: Translate many content items at once, review the results, and manag
 
 ## Review translations
 
-<***>The **For review** and **Translated** tabs: review statuses, accepting or rejecting translations in bulk, opening an item in the side-by-side view. Link to [Review automatic translation](../content_management/translate_content.md#review-automatic-translation).</***>
+<***>The **For review** and **Translated** tabs: review statuses, accepting or rejecting translations in bulk, opening an item in the side-by-side view. Link to [Review automatic translation](translate_content.md#review-automatic-translation).</***>
 
 ## Retry, cancel, and delete jobs
 

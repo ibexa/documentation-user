@@ -4,7 +4,7 @@ description: Translations Hub helps you find content that needs translation, tra
 
 # Translations Hub
 
-<***>What Translations Hub is and who it's for (editors, translators, localization managers). Where to find it: **Translations Hub** in the main menu, with **Translations** and **Analytics**. Translations Hub requires the translations management configuration: link to [[= developer_doc =]]/multisite/translations_management/configure_translations_hub/.</***>
+<***>What Translations Hub is and who it's for (editors, translators, localization managers). Where to find it: **Translations Hub** in the main menu, with **Translations** and **Analytics**. Translations Hub requires the translations management configuration: link to [[= developer_doc =]]/translations_management/configure_translations_hub/.</***>
 
 <***>Screenshot: main menu with Translations Hub expanded, showing Translations and Analytics.</***>
 

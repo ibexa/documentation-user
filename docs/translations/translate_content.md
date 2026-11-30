@@ -12,9 +12,9 @@ The version visible to a visitor depends on the way your installation is set up 
 It makes it easier for you to provide, edit, and review translations.
 
 You can also translate your content translated automatically by using an external translation service.
-Automatic translation requires [configuration]([[= developer_doc =]]/multisite/translations_management/configure_translations_management) before you can use it.
+Automatic translation requires [configuration]([[= developer_doc =]]/translations_management/configure_translations_management) before you can use it.
 
-<***>Mention Translations Hub: to translate many content items at once, see [Work with bulk translations](../translations_hub/bulk_translations.md).</***>
+<***>Mention Translations Hub: to translate many content items at once, see [Work with bulk translations](bulk_translations.md).</***>
 
 ## Add website languages
 
@@ -109,7 +109,7 @@ Enabling at least one translation service is required before the editors can use
 
 To see the translation services that are available in your system, go to **Admin** -> **Languages** -> **Translation services** tab.
 
-The tab lists all translation services that have been [configured by the developer]([[= developer_doc =]]/multisite/translations_management/configure_translations_management/#configure-translation-providers).
+The tab lists all translation services that have been [configured by the developer]([[= developer_doc =]]/translations_management/configure_translations_management/#configure-translation-providers).
 Each service shows its name, vendor, and whether it's enabled.
 Disabled services don't appear as choices in the **Create a new translation** modal.
 
