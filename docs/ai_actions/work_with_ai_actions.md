@@ -13,7 +13,7 @@ If AI Actions, including at least one service connector, have been configured in
     The following description outlines the UI options displayed when either the default OpenAI connector or the Anthropic [LTS update]([[= developer_doc =]]/ibexa_products/editions/#lts-updates) is installed and configured.
 
     Response generation settings may vary depending on the AI service, model implementation, and action type, so the settings shown below might differ from those available in your installation.
-
+    
 ## View AI actions
 
 With the right permissions, you can view all AI actions configured in the application by navigating to the Admin Panel and selecting **AI actions**.
@@ -146,7 +146,7 @@ One such example could be sending out a text for translation by one service, and
 !!! note "[[= product_name_connect =]] configuration required"
 
     To use AI actions that interface with [[= product_name_connect =]], you must first [configure and initiate the connection]([[= developer_doc =]]/ai/ai_actions/configure_ai_actions/#configure-access-to-ibexa-connect), and [define templates](https://doc.ibexa.co/projects/connect/en/latest/scenarios/scenario_templates/#creating-templates) and/or [scenarios](https://doc.ibexa.co/projects/connect/en/latest/scenarios/creating_a_scenario/) in [[= product_name_connect =]].
-
+    
 1\. Navigate to the Admin Panel and select **AI actions**.
 
 2\. In the **AI actions** list, click **Create**.
