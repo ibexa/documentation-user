@@ -23,7 +23,7 @@ The welcome page provides access to the following resources and tools:
 - **Manage campaigns** - Opens the Qualifio panel where you can create and manage campaigns
 - **Visit Qualifio** - Opens the Qualifio page
 
-![Welcome page](img/welcome_page_activated.png "Welcome page")
+![Welcome page](../qualifio/img/welcome_page_activated.png "Welcome page")
 
 ## Campaign
 
@@ -77,7 +77,7 @@ This list includes all campaigns available on user's Qualifio account which are 
 You can set the dimensions of the field in which the campaign is displayed. To do it, insert width and height values in the proper fields.
 If size fields are blank, the system sets default template values. It's recommended to adjust them for better results.
 
-![Campaign block](img/campaign_block.png "Campaign block")
+![Campaign block](../qualifio/img/campaign_block.png "Campaign block")
 
 ### Campaign custom tag
 
@@ -88,4 +88,4 @@ This list includes all campaigns available on user's Qualifio account which are 
 You can set the dimensions of the field in which the campaign is displayed. To do it, select units, and provide width and height values in the proper fields.
 If size fields are blank, the system sets default template values. It's recommended to adjust them for better results.
 
-![Campaign custom tag](img/campaign_custom_tag.png "Campaign custom tag")
+![Campaign custom tag](../qualifio/img/campaign_custom_tag.png "Campaign custom tag")
