@@ -47,61 +47,28 @@ This in-app walkthroughs guide you through key features and help you get started
 
 You can complete each step of the onboarding tutorials, skip them entirely if you prefer to explore on your own, or restart them anytime from your [user settings](#user-settings) under the **Browsing** section.
 
-### View and edit user profile
+### View and edit user settings
 
-If you're an editor, depending on the system configuration, you may be able to view and edit the user profile, which can contain the following information:
+To view and edit user settings, in the upper-right corner of the screen, click your avatar icon.
+Then, from the drop-down menu, select **User settings**.
 
-- Avatar image
-- First and last name
-- Email
-- Department
-- Position
-- Location
-- Signature
-- Roles the user is assigned to
-- Recent activity
-
-!!! note
-
-    To display the [recent activity](recent_activity.md) log, your [user role](../permission_management/permissions_and_users.md) must have the **Activity Log / Read** permission.
-
-![User profile](img/user_profile_preview.png "User profile")
-
-To access your user profile, in the upper-right corner of the screen, click your avatar icon.
-Then, from the drop-down menu, select **Profile**.
-
-To edit your user profile, in the **User profile** screen, in the **Summary** section, click **Edit**.
-
-You can now modify the following entries:
-
-- Avatar image
-- First and last name
-- Signature
-- Department
-
-!!! note
-
-    The fields may differ depending on your system configuration.
-
-To edit your avatar, in the **Image** area, click **Upload file** or drag and drop your photo.
-If necessary, you can [edit the photo with the Image Editor](edit_images.md).
-After you finish, the avatar is uploaded and is visible in the back office.
-
-![Edit avatar](img/user_profile_avatar.png "Edit avatar")
-
-!!! note
-
-    If you don't set your own image, a default avatar with your initials is displayed.
-
-To save changes to the user profile, click **Update**.
-
-### User settings
-
-You can access your user settings on the right side of the top bar:
-
-![User preferences menu](img/user_preferences.png)
+![User settings](img/user_settings.png "User settings")
 
 Here you can [change your user password](get_started.md#change-the-password) and define your user preferences, such as preferred timezone, short and full date, and time format, or back office language.
+
+#### Change the password
+
+You can change your user [password]([[= developer_doc =]]/users/passwords/) at any time.
+To do it, first, access your **User settings**, and go to **Account settings** tab.
+Then, click **Change password**.
+
+![Change password](img/change_password.png "Change password")
+
+Fill in all the required fields and click **Save** to save changes.
+When you change your password, you can see the password requirements displayed on the screen to ensure your new password meets the system's criteria.
+Click **Discard** to reject your changes and return to the previous screen.
+
+![Editing password](img/editing_password.png "Editing password")
 
 #### Location
 
@@ -146,19 +113,3 @@ Here you can [change your user password](get_started.md#change-the-password) and
 |Setting|Description|
 |-------|-----------|
 |Active dashboard|Sets which dashboard is displayed after you log in.|
-
-### Change the password
-
-You can change your user [password]([[= developer_doc =]]/users/passwords/) at any time.
-To do it, first, access your user profile, and go to **Account settings** tab.
-Then, click **Change password**.
-
-![Change password](img/change_password.png "Change password")
-
-Fill in all the required fields and click **Save and close** to save changes.
-When you change your password, you can see the password requirements displayed on the screen to ensure your new password meets the system's criteria.
-Click **Discard** to reject your changes and return to the previous screen.
-
-![Editing password](img/editing_password.png "Editing password")
-
-<!--ARCADE EMBED START--><div style="position: relative; padding-bottom: calc(51.27314814814815% + 41px); height: 0; width: 100%;"><iframe src="https://demo.arcade.software/hmXfcsazcGSJbHzOpKAx?embed&embed_mobile=tab&embed_desktop=inline&show_copy_link=true" title="Log in, navigate to the user profile, and change the password" frameborder="0" loading="lazy" webkitallowfullscreen mozallowfullscreen allowfullscreen allow="clipboard-write" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; color-scheme: light;" ></iframe></div><!--ARCADE EMBED END-->
