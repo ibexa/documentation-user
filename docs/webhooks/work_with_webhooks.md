@@ -1,6 +1,6 @@
 ---
 description: Create webhooks that notify external systems about content changes, and monitor their deliveries.
-month_change: false
+month_change: true
 ---
 
 # Work with webhooks
