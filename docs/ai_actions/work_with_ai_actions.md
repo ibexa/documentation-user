@@ -109,7 +109,7 @@ For a list of available settings, see [Edit existing AI actions](#edit-existing-
 
 ### Create AI actions that control taxonomy suggestions
 
-If the [Taxonomy suggestions]([[= developer_doc =]]/content_management/taxonomy/taxonomy#taxonomy-suggestions) feature is enabled in your system, before editors can use it to pick from product categories or tags suggested by an AI service, you must configure an AI action for the product types, or content types of your choice.
+If the [Taxonomy suggestions]([[= developer_doc =]]/content_management/taxonomy/taxonomy#taxonomy-suggestions) feature is enabled in your system, before editors can use it to pick from product categories or tags suggested by an AI service, you must configure an AI action for the product types or content types of your choice.
 
 1. Navigate to the Admin Panel and select **AI actions**.
 
@@ -182,4 +182,4 @@ You can duplicate existing actions, for example, to create a variant version of 
 To do so, in the **AI actions** list, click the **Duplicate** icon next to a name of the AI action that you want to duplicate.
 
 You can then modify the duplicated action (for example, change its name or fine-tine the instructions), enable it and save your changes.
-If you discard your changes, the duplicated action appears on the actions list with status Disabled.
+If you discard your changes, the duplicated action will appear on the actions list with status Disabled.
