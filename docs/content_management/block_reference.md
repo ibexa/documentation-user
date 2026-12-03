@@ -110,9 +110,7 @@ To do it:
 3. Select an audience to preview the page for it.
    Use **Clear** at the top to clear the selection.
 4. Click **Save and close** to apply the preview, or **Discard** to return without applying the changes.
-
-![Visibility](../personalization/img/visibility_page_builder.png)
-
+   ![Visibility](../personalization/img/visibility_page_builder.png)
 
 ### Banner block
 
