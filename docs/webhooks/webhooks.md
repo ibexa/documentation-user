@@ -13,6 +13,4 @@ The message describes what happened, for example, "content published", who did i
 If you have the right permissions, you can create webhooks, decide which events they react to, and limit them to specific content types, sections, or parts of the content tree.
 You can also check the history of all messages sent by a webhook, see whether they've been received, and send them again if needed.
 
-Webhooks are available once your organization's development team has [installed and configured]([[= developer_doc =]]/webhooks/configure_webhooks/) them.
-
 For more information, see [Work with webhooks](work_with_webhooks.md).
