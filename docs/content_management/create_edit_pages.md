@@ -74,7 +74,7 @@ The following table presents buttons and provides a short description of their f
 |------|-----------|
 |![Fields button](page_builder_toolbar_editpreview.png)|Edit main details of the page, like title and description.|
 |![Switch layouts](page_builder_toolbar_switch_layout.png)|Switch between page layouts.|
-|![Preview segments](page_builder_toolbar_preview_segment.png)|Access preview of the page for a given segment.|
+|![Preview audiences](page_builder_toolbar_preview_segment.png)|Access preview of the page for a given audience.|
 |![Timeline button](page_builder_toolbartimelinetoggler.png)|Access the timeline to preview how the page changes with time. You can also view the list of all upcoming scheduled events.|
 |![View toggler](page_builder_toolbar_devicestoggler.png)|Toggle through to see how the page is rendered on different devices.|
 |![Page blocks toolbox](page_builder_toolboxelements.png)|Move Page blocks / Structure view toolbox to the other side of the screen.|
@@ -148,7 +148,7 @@ For a list of blocks available out of the box, see [Block reference](block_refer
 
     Before you add a block that involves products, product types, or product categories, make sure your that your [user role](../permission_management/permissions_and_users.md) has the `Product/View` and `Product type/View` permission.
 
-    Before you add a [recommendation block](raptor_recommendation_blocks.md), make sure that the [[= product_name_cdp_base =]] integration is properly [configured]([[= developer_doc =]]/recommendations/raptor_integration/connector_installation_configuration/).
+    Before you add a [recommendation block](../personalization/recommendations/raptor_recommendation_blocks.md), make sure that the [[= product_name_cdp_base =]] integration is properly [configured]([[= developer_doc =]]/recommendations/raptor_integration/connector_installation_configuration/).
 
 You can work with the block, for example, duplicate it, change its position, or delete it.
 Hover over the block and the toolbar appears.
@@ -238,7 +238,7 @@ This function is available for following blocks:
 - Embed
 - Gallery
 - Product collection
-- Targeting
+- Audience targeting
 - Text
 
 ##### Distraction free mode

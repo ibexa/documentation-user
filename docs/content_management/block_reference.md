@@ -10,6 +10,7 @@ The following blocks are provided with a clean installation of [[= product_name 
 
 |Block|Description|
 |-----|-----------|
+|[Audience targeting](#audience-targeting-block)|Embeds an content item based on the [audience](content_organization/classify_content.md#audiences) the user belongs to. |
 |[Banner](#banner-block)|Displays an image content item with a URL attached to it.|
 |[Campaign](#campaign-block)|Displays a campaign selected from [[= product_name_engage =]].|
 |[Catalog](#catalog-block)|Displays products from a specific catalog to a selected customer group.|
@@ -27,13 +28,12 @@ The following blocks are provided with a clean installation of [[= product_name 
 |[RSS](#rss-block)|Loads and displays news from RSS feeds (channels). |
 |[Sales representative](#sales-representative)|Loads and displays company's sales representative.|
 |[SeenThis!](#seenthis-block)|Displays video with exceeded standard video restrictions of 3.5MB.|
-|[Targeting](#targeting-block)|Embeds an content item based on the [segment](content_organization/classify_content.md#segments) the user belongs to. |
 |[Text](#text-block)|Enables you to add to the page a Rich Text block. |
 |[Video](#video-block)|Embeds a video into the page with standard playback controls. |
 
 !!! note
 
-    For recommendation blocks provided by the [[= product_name_cdp_base =]] integration, see [Recommendation block reference](raptor_recommendation_blocks.md).
+    For recommendation blocks provided by the [[= product_name_cdp_base =]] integration, see [Recommendation block reference](../personalization/recommendations/raptor_recommendation_blocks.md).
 
 Page Builder has two main views that you can use while creating a page:
 
@@ -75,6 +75,44 @@ In the block configuration, on the **Design** tab, under the **View** field, you
 In the block configuration, on the **Scheduler** tab, you can set a date for the block to be revealed or hidden.
 
 ## Standard blocks
+
+### Audience targeting block
+
+The Audience targeting block displays content based on the audiences a user belongs to.
+
+On the **Properties** tab, set values in the following fields:
+
+- **Name** – Enter a name for the page block.
+- **Content matching priority rules**:
+    - **Select content** - first, select content visible for specific audience.
+    - **Select audience** - when content is chosen, select one or more audiences to match the content.
+- **Fallback content (optional)** — This content is visible to all other audiences. Click **Select content**, browse the content, and choose the default content item to display when no priority rules are valid. If not selected, the block appears empty to all other audiences.
+
+The rules are checked in order,  If a user belongs to multiple audiences, the first match wins.
+
+For example, consider the following configuration:
+
+| Audience   | Content displayed |
+|------------|-------------------|
+| Audience A | Content 1         |
+| Audience B | Content 2         |
+| Audience C | Content 3         |
+
+To a user who belongs to **Audience A**, **Audience B**, and **Audience C**, **Content 1** is displayed, because the block evaluates rules from top to bottom and stops at the first match.
+Even though the user also belongs to **Audience B** and **Audience C**, those rules are never evaluated in this case.
+
+You can preview the page for each of the available audiences.
+To do it:
+
+1. Click **Visibility** in the top bar of Page Builder to open the *Audiences* screen.
+2. Select **Anonymous user (Default)** or **Defined** to choose defined audiences.
+   Use the search bar or expand the **Group** filter to find audiences.
+3. Select an audience to preview the page for it.
+   Use **Clear** at the top to clear the selection.
+4. Click **Save and close** to apply the preview, or **Discard** to return without applying the changes.
+
+![Visibility](../personalization/img/visibility_page_builder.png)
+
 
 ### Banner block
 
@@ -261,33 +299,6 @@ On the **Properties** tab, set values in the following fields:
 
     SeenThis! technology might be blocked by some ad blocker solutions. If you can't see the block once configured, check the ad blocker configuration.
 
-### Targeting block
-
-Targeting block provides recommendation of content based on users related to the configured segments.
-
-On the **Properties** tab, set values in the following fields:
-
-- **Name** – Enter a name for the page block.
-- **Select default content** — Click **Select content**, browse the content, and choose the default content item to display when no priority rules are valid.
-- **Setup segment and content matching priority rules** — Select a segment group and a segment, then click **Select content** and navigate to the content item that you want to display for the selected group.
-
-The rules are checked in order, so when a user belongs to more than one segment, the first rule applies.
-
-For example, consider the following configuration:
-
-| Segment   | Content displayed |
-|-----------|-------------------|
-| Segment A | Content 1         |
-| Segment B | Content 2         |
-| Segment C | Content 3         |
-
-To a user who belongs to **Segment A**, **Segment B**, and **Segment C**, **Content 1** is displayed, because the block evaluates rules from top to bottom and stops at the first match.
-Even though the user also belongs to **Segment B** and **Segment C**, those rules are never evaluated in this case.
-
-You can preview the page for each of the available segments:
-
-![Previewing page for a given segment](img/page_builder_segment_preview.png)
-
 ### Text block
 
 Adds a Rich Text block to the page.
@@ -318,4 +329,4 @@ On the **Properties** tab you can preview the selected video before adding it to
 ## Recommendation blocks
 
 One of the elements of the [[= product_name_cdp_base =]] integration is the addition of recommendation blocks.
-For more information, see [Recommendation block reference](raptor_recommendation_blocks.md).
+For more information, see [Recommendation block reference](../personalization/recommendations/raptor_recommendation_blocks.md).
