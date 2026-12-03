@@ -20,7 +20,7 @@ You can create products using either manual or bulk method.
 Bulk method can be used only at the developer level.
 See [Products]([[= developer_doc =]]/product_catalog/product_api/#products) for a technical guide on how to do this.
 
-1\. Click **Product catalog** -> **Products**.
+1\. Click **Products** -> **All products**.
 
 2\. If you're adding a new product, click **Create** and skip to step 4.
 

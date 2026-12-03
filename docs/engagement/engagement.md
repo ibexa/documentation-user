@@ -9,28 +9,23 @@ month_change: false
 It gives you the ability to use multiple tools to engage your audiences.
 You can use interactive content to build relationships and collect important data, for example, a list of recent orders, or personal information about customers.
 
-## Request access
+## Welcome page
 
-To use [[= product_name_engage =]], you must make arrangements with [[= product_name_base =]] to define the initial configuration, and then get and set up a user account.
+When you click **Engagement** in the main menu, the welcome page opens and displays the current activation state and options for managing your campaigns.
 
-1\. In the main menu, go to **Ibexa Engage**.
+The welcome page displays:
 
-2\. On the left panel, go to **Ibexa Engage**.
+- information about campaign tools available with [[= product_name_engage =]], like [Campaign block](#campaign-block) or [Campaign custom tag](#campaign-custom-tag)
+- **Manage campaigns** button with a direct link to [[[= product_name_engage =]] login page and panel](https://app.qualifio.com/s/)
+- **Visit Qualifio** button with a link to [[[= product_name_engage =]] official product page](https://qualifio.com/en)
+- **Go to User Guide** button with a link to [[[= product_name_engage =]] support page](https://support.qualifio.com/hc/en-us)
 
-3\. On the welcome page, provide the required information:
+![Engagement - welcome page](img/engagement_welcome_page.png "Engagement - welcome page")
 
-- First and last name
-- Email address
+The welcome page shows the activation state of Engagement:
 
-4\. Accept **Terms and Conditions**, and then click **Send request**.
-
-![Welcome page - form](img/welcome_page_form.png "Welcome page - form")
-
-[[= product_name_base =]] team creates the user account and provides you with its details.
-An invitation link is sent during the setup process.
-Once the registration and configuration process is completed, the welcome page displays information about campaign tools available with [[= product_name_engage =]] and a link to this article.
-
-![Welcome page - active account](img/welcome_page_activated.png "Welcome page - active account")
+- **Activated** - Engagement is active and ready to use 
+- **Non active** - Engagement is not currently active
 
 Click **Manage campaigns in Qualifio** to open a Qualifio page, where you can create and manage campaigns.
 
@@ -72,8 +67,12 @@ Every campaign includes at least one publication channel, which you can choose f
 ## Work with campaigns
 
 You can create, configure, and manage campaigns with [Qualifio](https://developers.qualifio.com/docs/campaigns/).
-To access the Qualifio Manager page and create or manage campaigns, in the main menu, go to **Qualifio** and click **Manage campaigns in Qualifio**.
-To display your campaign on the website, use one of the available tools - Campaign block or Campaign custom tag.
+To access the Qualifio Manager page and create or manage campaigns, in the main menu, go to **Engagement** and click **Manage campaigns**.
+
+To display your campaign on the website, use one of the following options:
+
+- [Campaign block](#campaign-block) - add campaigns to pages in Page Builder
+- [Campaign custom tag](#campaign-custom-tag) - embed campaigns in Rich Text fields
 
 For more information about creating and managing campaigns, see [Qualifio Campaigns documentation](https://support.qualifio.com/hc/en-us/categories/202280638-Campaigns).
 

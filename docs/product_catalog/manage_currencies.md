@@ -7,7 +7,7 @@ description: Define currencies that the system uses for calculating product pric
 Currencies are taken into account when calculating product price.
 
 You can configure currencies available in the system.
-To do it, in the left panel, go to **Product catalog** -> **Currencies**.
+To do it, in the left panel, go to **Products** -> **Currencies**.
 
 ![Manage currencies](img/manage_currencies.png "Manage currencies")
 
