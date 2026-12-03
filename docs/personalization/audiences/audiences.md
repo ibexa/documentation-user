@@ -13,7 +13,7 @@ An audience is a group of users who meet specified criteria.
 In Raptor, an audience is a dynamically updated group of customers who share specific behavioral, transactional, or demographic attributes.
 
 You can unify data across various touchpoints (such as website tracking, mobile apps, CRM, and offline transactions).
-Audiences allow you to group users based on what they have done, what they have not done, or who they are, enabling targeted marketing and personalized customer experiences.
+Audiences allow you to group users based on what they have done, what they have not done, or who they are, enabling targeted marketing, and personalized customer experiences.
 
 ![Examples of audiences](../img/audiences.png)
 
@@ -68,4 +68,3 @@ To add audiences to the group, click **Add** next to *Audiences under this group
 Click **Remove** to remove an audience from the list.
 
 [Create audience group](../img/create_audience_group.png)
-
