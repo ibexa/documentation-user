@@ -3,11 +3,11 @@ INHERIT: plugins.yml
 site_name: User Documentation
 repo_url: https://github.com/ibexa/documentation-user
 site_url: https://doc.ibexa.co/projects/userguide/en/latest/
-edit_uri: blob/5.0/docs
+edit_uri: blob/6.0/docs
 hooks:
     - hooks/edit_uri.py  
     - hooks.py
-copyright: "Copyright 1999-2026 Ibexa AS and others"
+copyright: "Copyright 1999-2027 Ibexa AS and others"
 validation:
     omitted_files: warn
     absolute_links: warn
