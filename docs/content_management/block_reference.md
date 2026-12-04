@@ -10,24 +10,24 @@ The following blocks are provided with a clean installation of [[= product_name 
 
 | Category        | Block                                                               | Description                                                                                                           |
 |-----------------|---------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
-| Content         | [Audience targeting](#targeting-block)                              | Embeds an content item based on the [segment](content_organization/classify_content.md#segments) the user belongs to. |
+| Content         | [Audience targeting](#audience-targeting-block)                     | Embeds an content item based on the [segment](content_organization/classify_content.md#segments) the user belongs to. |
 | Content         | [Content list](#content-list-block)                                 | Displays content items of a chosen content type (or types) that are contained in a selected folder.                   |
 | Content         | [Banner](#banner-block)                                             | Displays an image content item with a URL attached to it.                                                             |
-| Content         | [Content collection](#collection-block)                             | Displays a set of content items you select manually from the content structure.                                       |
-| Content         | [Content embed](#embed-block)                                       | Embeds a content item of any content type on the page.                                                                |
+| Content         | [Content collection](#content-collection-block)                     | Displays a set of content items you select manually from the content structure.                                       |
+| Content         | [Content embed](#content-embed-block)                               | Embeds a content item of any content type on the page.                                                                |
 | Content         | [Gallery](#gallery-block)                                           | Displays all images contained in a selected folder.                                                                   |
 | Content         | [Video](#video-block)                                               | Embeds a video into the page with standard playback controls.                                                         |
-| Content         | [RSS feed](#rss-block)                                              | Loads and displays news from RSS feeds (channels).                                                                    |
+| Content         | [RSS feed](#rss-feed-block)                                         | Loads and displays news from RSS feeds (channels).                                                                    |
 | Content         | [Content scheduler](schedule_publishing.md#content-scheduler-block) | Displays content items at a pre-defined time.                                                                         |
 | Content         | [Text](#text-block)                                                 | Enables you to add to the page a Rich Text block.                                                                     |
 | Data collection | [Form](#form-block)                                                 | Embeds a Form content item that you select from the content structure.                                                |
 | Data collection | [Campaign](#campaign-block)                                         | Displays a campaign selected from [[= product_name_engage =]].                                                        |
-| Products        | [Product catalog](#catalog-block)                                   | Displays products from a specific catalog to a selected customer group.                                               |
+| Products        | [Product catalog](#product-catalog-block)                           | Displays products from a specific catalog to a selected customer group.                                               |
 | Products        | [Product collection](#product-collection-block)                     | Displays a list of specifically selected products.                                                                    |
 | Products        | [Product embed](#product-embed)                                     | Displays a specific product.                                                                                          |
 | Commerce        | [Orders](#orders-block)                                             | Displays a list of orders associated with a particular company or individual customer.                                |
 | Customer portal | [Sales representative](#sales-representative)                       | Loads and displays company's sales representative.                                                                    |
-| Custom          | [Custom code](#code-block)                                          | Enables you to place content on your page, for example, text, links, or images, using custom HTML.                    |
+| Custom          | [Custom code](#custom-code-block)                                   | Enables you to place content on your page, for example, text, links, or images, using custom HTML.                    |
 | TODO            | [[[= product_name_connect =]]](#ibexa-connect-block)                | Retrieves and displays data from an [[= product_name_connect =]] webhook.                                             |
 | TODO            | [SeenThis!](#seenthis-block)                                        | Displays video with exceeded standard video restrictions of 3.5MB.                                                    |
 
@@ -94,7 +94,7 @@ On the **Properties** tab, set values in the following fields:
 - **Name** – Enter a name for the campaign.
 - **Campaign** – Select a campaign that you want to display on the page. The list contains only those campaigns from your Qualifio account, which are active or scheduled to launch in the future.
 
-### Catalog block
+### Product catalog block
 
 Shows products from a chosen catalog tailored for a particular group of customers, ensuring a personalized browsing experience.
 
@@ -109,7 +109,7 @@ On the **Properties** tab, set values in the following fields:
 
 On the **Design** tab, in the **View** field, select the layout to be used to present a list of products and submit your changes.
 
-### Code block
+### Custom code block
 
 Enables you to use custom HTML to add customized text, links, images, and more to your page.
 On the **Properties** tab, set values in the following fields:
@@ -117,7 +117,7 @@ On the **Properties** tab, set values in the following fields:
 - **Name** — Enter a name for the page block.
 - **Content** — Enter the HTML code for the content you want to display.
 
-### Collection block
+### Content collection block
 
 Displays a collection of content items manually selected from the content structure, allowing you to feature specific content for promotional campaigns or highlight essential information on your website.
 On the **Properties** tab, set values in the following fields:
@@ -128,7 +128,7 @@ On the **Properties** tab, set values in the following fields:
 All selected content items appear in the **Selected items** box at the bottom of the window.
 When done selecting, click **Confirm**.
 
-### Content List block
+### Content list block
 
 Displays content items of specified content type from a selected folder, simplifying access to categorized information or targeted content presentation on your site.
 On the **Properties** tab, set values in the following fields:
@@ -138,7 +138,7 @@ On the **Properties** tab, set values in the following fields:
 - **Limit** — Set the number of products to be displayed.
 - **Content types to be displayed** — Select content type(s) to be displayed.
 
-### Embed block
+### Content embed block
 
 Place any content item directly on the page. This function works across all content types seamlessly.
 On the **Properties** tab, set values in the following fields:
@@ -215,7 +215,7 @@ On the **Properties** tab, set values in the following fields:
 - **Name** – Enter a name for the page block.
 - **Product code** — Enter the product code and click **Add** or click **Select products**. Then, select a single product, and click **Confirm**.
 
-### RSS block
+### RSS feed block
 
 Imports and showcases news content from RSS feeds (channels), helping users stay informed with the latest updates and diverse news sources.
 On the **Properties** tab, set values in the following fields:
@@ -261,7 +261,7 @@ On the **Properties** tab, set values in the following fields:
 
     SeenThis! technology might be blocked by some ad blocker solutions. If you can't see the block once configured, check the ad blocker configuration.
 
-### Targeting block
+### Audience targeting block
 
 Targeting block provides recommendation of content based on users related to the configured segments.
 
