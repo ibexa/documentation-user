@@ -4,30 +4,109 @@ description: Monitor translation coverage, review backlog, translation jobs, and
 
 # Translation analytics
 
-<***>Intro: what the Analytics screen shows and who uses it. Document only the widgets and metrics that exist in the code.</***>
+The **Analytics** screen of [Translations hub](translations_hub.md) shows the state of translations in your repository.
+Localization managers use it to see how complete translations are in each language, which translations are outdated, where review work accumulates, and how well translation providers perform.
+Each figure has a link to its tab on the **Translations** screen where localization managers can take actions, for example, start a bulk translation of missing content items or review waiting drafts.
 
-<***>Screenshot: Analytics screen with all widgets.</***>
+To open the screen, in the main menu, go to **Translations hub** -> **Analytics**.
 
-## Filter analytics
+## Scope of analytics
 
-<***>Timeline filter (last week, last month, last year), language filter, the Context drop-down list in the top bar.</***>
+Analytics count translations of content items in the content structure, one for each content item and target language.
+A content item counts only for languages other than its main language.
+
+Which content and languages fall within the scope of analytics depends on the [**Context**](discover_ui.md#site-context) drop-down list in the top bar:
+
+- when you select a website, the scope is the content of that website and the languages that it uses
+- when you don't select any website, the scope is the whole content structure and all languages in the repository
+
+A translation counts as translated when it's published.
+Drafts, including accepted machine translations that aren't published yet, don't count as translated.
+
+A translation is outdated when the source version of a content item was published again after the translation was last updated.
 
 ## Translation overview
 
-<***>Tiles: translation coverage, outdated translations, waiting for review, content items translation summary. What each number means, and where clicking it leads (links to bulk translation tabs).</***>
+The **Translation overview** section summarizes the current state of translations:
 
-## Language coverage
+- **Translation coverage** - the share of translated content items, compared with all content items that should exist in the target languages, and the number of content items that are translated and remaining
+- **In progress** - the number of bulk translation jobs that are running
+- **Waiting for review** - the number of machine translations that have waited for review longer than the period that you select under **Waiting time**: one week, two weeks, one month, or one year
+- **Outdated** - the share of translated content items whose source version has changed after the translation
 
-<***>Coverage per language, and starting a bulk translation from the coverage table.</***>
+![Overview part of the Analytics screen](img/translations_hub_analytics_overview.png "Overview part of the Analytics screen")
+
+Links in the section lead to the jobs in the **History** tab, to the translations waiting for review, and to the outdated translations.
+
+## Translation
+
+The **Translation** section shows coverage in detail.
+At the top of the section, you can limit the data presented in the section to content published in the last week, month, or year, and to one language.
+
+![Translation part of the Analytics screen](img/translations_hub_analytics_translation.png "Translation part of the Analytics screen")
+
+**Coverage** lists the target languages, with the share and number of content items translated into each.
+To hide the languages where all content is translated, turn on **Hide completed**.
+In the **Actions** column, click the **Start translation** icon to open the **Missing** tab for that language, where you can start a [bulk translation](bulk_translations.md) job.
+
+**Content items** shows how translations of content items split into:
+
+- **Translated** - published translations
+- **For review** - machine translations that wait for review
+- **Missing** - translations that aren't published and don't wait for review, including accepted translations that aren't published yet
+
+## Provider statistics
+
+The **Provider statistics** section shows how well translation providers perform.
+It includes all translations made by the providers so far, and you can limit the data presented in this section to selected providers.
+The section shows the overall figures and a chart that compares them for each provider and model:
+
+- **Modification rate** - how much of the machine-translated text reviewers changed before they approved or published the translation
+- **Failed rate** - how many translation requests the provider failed to handle
+- **Rejection rate** - how many machine translations reviewers rejected at least once
+
+Use these figures to compare providers when you decide which provider handles which [language pair](translate_content.md#language-pairs).
+
+![Provider statistics part of the Analytics screen](img/translations_hub_analytics_translation.png "Provider statistics part of the Analytics screen")
+
+### How provider statistics are calculated
+
+**Modification rate** compares the text that the provider returned with the text after review.
+The system counts the characters that reviewers added, removed, or replaced, and divides the sum by the length of the provider's output.
+Longer texts weigh more than shorter ones.
+Formatting is ignored, the system compares the text only.
+
+The modification is measured once for each translation - when a reviewer approves or publishes it for the first time.
+Changes made later don't count.
+Changes that a reviewer makes in the side-by-side view count only after they are saved.
+The side-by-side view saves the draft automatically every minute, so if you accept a translation less than a minute after you edit it, your last changes might not count.
+
+**Failed rate** divides the number of requests that the provider failed, for example, because the service was unavailable, the quota was exceeded, or the result was empty, by the number of all translation requests.
+Every retry counts as a separate request.
+Requests that the system rejected before calling the provider, for example, because the language isn't supported or the content item is too large, don't count.
+
+**Rejection rate** divides the number of translations that reviewers rejected at least once by the number of reviewed translations.
+A translation counts as reviewed when it was approved, rejected, or published while it waited for review.
+
+When you select a website, provider statistics also include product translations, which don't belong to the website's content structure.
 
 ## Translation jobs
 
-<***>Latest translation jobs and the jobs chart by status.</***>
+The **Jobs translation** section shows bulk translation jobs.
+A chart shows how jobs split by status: for review, in progress, translated, and failed.
+The list shows the latest jobs with their status and the user who started them.
+To see all jobs, click **View all**, which opens the **History** tab.
+You can limit the data presented in this section to jobs by selecting target languages.
 
-## Translation provider statistics
+![Jobs statistics part of the Analytics screen](img/translations_hub_analytics_jobs.png "Jobs statistics part of the Analytics screen")
 
-<***>Failure rate and modification rate per provider: how each is calculated, in plain language (modification rate compares the machine translation with the accepted text). Verify definitions in code.</***>
+## Translation analytics on the dashboard
 
-## Analytics widgets on the dashboard
+You can add translation analytics to your [dashboard](work_with_dashboard.md) with the following blocks:
 
-<***>Which widgets can be added to the dashboard, and how. Link to the dashboard documentation.</***>
+- [**Translation overview**](dashboard_block_reference.md#translation-overview-block)
+- [**Translation coverage**](dashboard_block_reference.md#translation-coverage-block)
+- [**Translation jobs**](dashboard_block_reference.md#translation-jobs-block)
+- [**Translation provider statistics**](dashboard_block_reference.md#translation-provider-statistics-block)
+
+Each block links to the **Analytics** screen.
