@@ -5,8 +5,8 @@ description: Monitor translation coverage, review backlog, translation jobs, and
 # Translation analytics
 
 The **Analytics** screen of [Translations hub](translations_hub.md) shows the state of translations in your repository.
-Localization managers use it to see which languages lag behind, which translations are outdated, where review work accumulates, and how well translation providers perform.
-From each figure, you can go to the tab of the **Translations** screen where you can act on it, for example, start a bulk translation of missing content items or review waiting drafts.
+Localization managers use it to see how complete translations are in each language, which translations are outdated, where review work accumulates, and how well translation providers perform.
+Each figure has a link to its tab on the **Translations** screen where localization managers can take actions, for example, start a bulk translation of missing content items or review waiting drafts.
 
 To open the screen, in the main menu, go to **Translations hub** -> **Analytics**.
 
@@ -74,9 +74,9 @@ Use these figures to compare providers when you decide which provider handles wh
 **Modification rate** compares the text that the provider returned with the text after review.
 The system counts the characters that reviewers added, removed, or replaced, and divides the sum by the length of the provider's output.
 Longer texts weigh more than shorter ones.
-Formatting is ignored: the system compares the text only.
+Formatting is ignored, the system compares the text only.
 
-The modification is measured once for each translation: when a reviewer approves or publishes it for the first time.
+The modification is measured once for each translation - when a reviewer approves or publishes it for the first time.
 Changes made later don't count.
 Changes that a reviewer makes in the side-by-side view count only after they are saved.
 The side-by-side view saves the draft automatically every minute, so if you accept a translation less than a minute after you edit it, your last changes might not count.
@@ -104,10 +104,9 @@ You can limit the data presented in this section to jobs by selecting target lan
 
 You can add translation analytics to your [dashboard](work_with_dashboard.md) with the following blocks:
 
-- **Translation overview**
-- **Translation coverage**
-- **Translation jobs**
-- **Translation provider statistics**
+- [**Translation overview**](dashboard_block_reference.md#translation-overview-block)
+- [**Translation coverage**](dashboard_block_reference.md#translation-coverage-block)
+- [**Translation jobs**](dashboard_block_reference.md#translation-jobs-block)
+- [**Translation provider statistics**](dashboard_block_reference.md#translation-provider-statistics-block)
 
-In block settings, you can select the website, and, depending on the block, the languages or providers.
 Each block links to the **Analytics** screen.
