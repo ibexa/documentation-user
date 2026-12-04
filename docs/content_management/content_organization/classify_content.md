@@ -57,7 +57,7 @@ Click **Favourites** in the left menu to view your list of favourite content ite
 
 With segments you can target content at specific groups of your users.
 You can use them to display different content to different page visitors.
-To do it, use the [Targeting block](block_reference.md#targeting-block).
+To do it, use the [Audiance targeting block](block_reference.md#audience-targeting-block).
 
 You can create and configure segments and segment groups in the **Admin** section of the back office.
 
