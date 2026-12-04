@@ -166,7 +166,7 @@ The back office offers several entry points where you can access the side-by-sid
 
 ### Source and target columns
 
-Depending on [user settings](get_started.md#user-settings), the source language column appears on the left or right of the side-by-side view.
+Depending on [user settings](get_started.md#view-and-edit-user-settings), the source language column appears on the left or right of the side-by-side view.
 By default, the source is on the left.
 
 Translatable non-textual fields remain active in the translation column.
