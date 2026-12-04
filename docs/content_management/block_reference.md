@@ -88,7 +88,8 @@ On the **Properties** tab, set values in the following fields:
     - **Select audience** - when content is chosen, select one or more audiences to match the content.
 - **Fallback content (optional)** — This content is visible to all other audiences. Click **Select content**, browse the content, and choose the default content item to display when no priority rules are valid. If not selected, the block appears empty to all other audiences.
 
-The rules are checked in order,  If a user belongs to multiple audiences, the first match wins.
+The rules are checked in order.
+If a user belongs to multiple audiences, the first match wins.
 
 For example, consider the following configuration:
 
