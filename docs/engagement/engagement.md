@@ -24,7 +24,7 @@ The welcome page displays:
 
 The welcome page shows the activation state of Engagement:
 
-- **Activated** - Engagement is active and ready to use 
+- **Activated** - Engagement is active and ready to use
 - **Non active** - Engagement is not currently active
 
 Click **Manage campaigns in Qualifio** to open a Qualifio page, where you can create and manage campaigns.
