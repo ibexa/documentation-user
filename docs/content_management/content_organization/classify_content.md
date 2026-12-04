@@ -1,5 +1,6 @@
 ---
 description: Use sections, the Favourites list, or audiences to classify the content of your website.
+month_change: true
 ---
 
 # Classify content
