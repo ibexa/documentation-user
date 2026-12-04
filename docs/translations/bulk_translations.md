@@ -4,28 +4,157 @@ description: Translate many content items at once, review the results, and manag
 
 # Work with bulk translations
 
-<***>Intro: what a bulk translation job is, which content can be translated in bulk (content items, pages; products are excluded from some tabs, verify in code), one target language per job.</***>
+With bulk translation, you translate many content items into one language in a single job.
+The job runs in the background and creates a draft in the target language for each content item, which reviewers then approve or reject.
 
-## Find content that needs translation
+You work with bulk translations on the **Translations** screen of the [Translations hub](translations_hub.md).
+To open it, in the main menu, go to **Translations hub** -> **Translations**.
 
-<***>The **Missing** and **Outdated** tabs: what they list, filters, search (minimum query length), pagination.</***>
+The screen has the following tabs:
 
-<***>Screenshot: Missing tab with filters set and a few items selected.</***>
+- **Missing** - content items that don't have a published version in the selected language
+- **For review** - machine translations that wait for review
+- **Translated** - accepted translations that aren't published yet
+- **Outdated** - translations whose source content was published again after the translation
+- **History** - bulk translation jobs and their items
 
-## Start a bulk translation job
+The **Missing**, **For review**, **Translated**, and **Outdated** tabs list only content items that you have [a permission](work_with_permissions.md) to edit in the target language.
+The **History** tab lists all jobs.
+You can search the lists by name, and filter them, for example, by content type, target language, or the user who created the translation.
 
-<***>Procedure: select items, open the bulk translation setup, choose source and target languages, check the provider pre-selected from language pairs or choose another, review duplicates (items that already have the target language), remove items, start the job. What happens when no translation provider is configured.</***>
+!!! note "Bulk translation limitation"
 
-<***>Screenshot: bulk translation setup with languages, provider, and the list of items.</***>
+    With bulk translation, you can process content items from the content structure, including pages built with Page Builder, but you can't translate products.
+    To translate a product, use the [side-by-side view](translate_content.md#side-by-side-translation-view).
 
-## Track bulk translation jobs
+## Start translation job
 
-<***>The **History** tab: job statuses, progress, job details, notifications that link to the job.</***>
+To translate content items in bulk:
+
+1\. In the **Missing** tab, in the **Target language** filter, select the language that you want to translate into.
+The list shows content items that don't have a published version in that language.
+
+!!! note "Maximum job size"
+
+    A job can include up to 500 content items.
+    When you start a job for all missing content items in a language, for example, from the [coverage table in analytics](translation_analytics.md#translation), only the first 500 are selected.
+
+2\. Select the content items that you want to translate, and click **Start translation**.
+
+![Content items selected in the Missing tab](img/bulk_translation_missing_tab.png "Content items selected in the Missing tab")
+
+3\. In the **Translation setup** window, in the **Configuration** section, you can change the the source languages, for example, if you know that versions in a certain language are more recent than the default one.
+
+4\. In the **Translation provider** field, check the translation provider.
+The provider assigned to the [language pair](translate_content.md#language-pairs) is pre-selected.
+If no language pair matches, the default provider is pre-selected.
+You can select another provider.
+You can also start a job even if [no provider exists](#start-job-without-translation-provider) for the selected language pair.
+
+![Translation setup](img/bulk_translation_setup.png "Translation setup")
+
+5\. Click **Save and continue**.
+
+6\. Some of the selected content items already have a version in the target language, for example, because you changed the target language in the previous step.
+The **Duplicates** section lists them.
+To remove a content item from the job, click the **Remove** icon next to it.
+For the content items that you keep, the job creates a new version of the existing translation.
+
+7.\ Click **Create drafts**.
+
+![Content items with existing translations in the target language](img/bulk_translation_duplicates.png "Content items with existing translations in the target language")
+
+8\. In the **Translation items** section, you can remove the content items that you don't want to translate.
+
+9\. Click **Start translation**.
+
+!!! note "Concurrent jobs"
+
+    You can't start a job for a target language when another job for that language is waiting or in progress.
+
+A message confirms that the job has started.
+When the job ends, you receive a [notification](notifications.md).
+Click the notification to see job details.
+
+### Start job without translation provider
+
+If no translation provider supports the selected language pair, the **Translation provider** field shows **No options available**, and a warning explains that the job creates language versions without a machine translation.
+
+![Translation setup without a translation provider](img/bulk_translation_no_provider.png "Translation setup without a translation provider")
+
+When you start a job without a provider, it creates empty drafts in the target language, with the "For review" status, which you can translate yourself.
+
+At this point, you can also click **Go back**, discard the translation job, and ask your administrator to [enable a translation service](translate_content.md#translation-services).
+
+## Track translation jobs
+
+The **History** tab lists bulk translation jobs with their target language, number of items, creator, end time, and status.
+You can filter the list by status, target language, and the user who created the job.
+
+![History tab](img/bulk_translation_history.png "History tab")
+
+A job can have one of the following statuses:
+
+- **Pending** - the job waits to be processed
+- **In progress** - the job is translating content items
+- **For review** - the job created drafts that wait for review
+- **Completed** - the job ended and its translations don't wait for review anymore
+- **Failed** - the job failed
+- **Cancelled** - the job was stopped before it ended
+
+To see the details of a job, click the **View** icon next to it.
+The job details screen shows the source language, the number of items, the estimated translation time, and each item with its target language, review status, and translation status.
+
+![Job details](img/bulk_translation_job_details.png "Job details")
+
+In the job details screen, you can accept or reject many translations at once.
+You can also click the three dots icon next to an item, and, depending on the item's state, select an action:
+
+- open the translation for [review](#review-translations)
+- translate the content item again, for example, when the translation has failed
+- [compare versions](work_with_versions.md#compare-versions) of the content item
+- delete the translation draft
+
+To translate a content item again, you must have permissions to edit it in the target language.
+If the item already has a translation draft, you also need permissions to remove versions, because the new translation replaces that draft.
+
+### Delete translation jobs
+
+To delete a job, in the **History** tab, click the **Delete** icon next to it, and confirm.
+Deleting a job deletes the drafts that it created, while published translations stay as they are.
+If the job is still running, it's stopped first.
+To delete a job, you must be able to edit all its content items.
+
+If the job didn't translate all its content items, for example, because it's still running, it was cancelled, or some items failed, you can choose whether to delete the drafts that it already created or keep them.
+
+To delete drafts, you need permissions to remove versions.
+For more information, see [Translations hub permissions](translations_hub.md#permissions).
 
 ## Review translations
 
-<***>The **For review** and **Translated** tabs: review statuses, accepting or rejecting translations in bulk, opening an item in the side-by-side view. Link to [Review automatic translation](translate_content.md#review-automatic-translation).</***>
+Every draft created by a bulk translation job has the "For review" status, and appears in the **For review** tab.
+The list also contains the manually triggered machine translations that wait for review.
 
-## Retry, cancel, and delete jobs
+![For review tab](img/bulk_translation_for_review.png "For review tab")
 
-<***>Retrying failed items, cancelling a running job (what happens to created drafts), deleting a job of any status (drafts created by the job are deleted, published versions stay). Who can do it.</***>
+To review a single translation, click the **Review** icon next to it.
+Content item drafts open in the [side-by-side view](translate_content.md#review-automatic-translation), where you can edit the translation, and accept or reject it.
+Drafts of pages open in Page Builder.
+
+To accept or reject many translations at once:
+
+1. In the **For review** tab, or in the [job details screen](#track-translation-jobs), select the translations that you want to process.
+2. Click **Approve** or **Reject**.
+
+Approved translations get the "Translated" status and move to the **Translated** tab.
+Rejected translations stay in the **For review** tab, and the rejection is counted in the [provider statistics](translation_analytics.md#provider-statistics).
+
+While the **Translated** tab lists accepted translations that aren't published yet, accepting a translation doesn't publish it.
+To publish a translation, [open the draft and publish it](#publish-translation), for example, from the content item's **Versions** tab.
+
+## Update outdated translations
+
+When an editor publishes the source content again, its existing translations become outdated, and they appear in the **Outdated** tab.
+
+To update an outdated translation, click the **Edit side-by-side** icon next to it.
+The translation opens in the [side-by-side view](translate_content.md#side-by-side-translation-view), where you can compare it with the updated source content.
