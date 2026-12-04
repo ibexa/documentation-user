@@ -39,7 +39,7 @@ For example, when you add or remove a field to the content type, the change is p
 
 4\. In the **Global properties** area, fill in global content type properties.
 
-![Editing a content type](img/content_type_general_properties.png "Editing a content type")
+![Editing a content type](img/content_type_global_properties.png "Content type - global properties")
 
 Each content type has the following global properties:
 
