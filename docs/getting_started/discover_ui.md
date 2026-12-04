@@ -27,7 +27,7 @@ F\. **Ask AI** button that opens the chat with the AI assistant
 
 G\. [Notification](notifications.md) icon that informs you about incoming assignments or requests, for example, when another user invites you to preview their work or when items are assigned for [your review](../content_management/workflow_management/editorial_workflow.md#review-queue)
 
-H\. User avatar with a drop-down menu with access to [user settings](get_started.md#view-and-edit-user-profile)
+H\. User avatar with a drop-down menu with access to [user settings](get_started.md#view-and-edit-user-settings)
 
 ### Site context
 
