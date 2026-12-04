@@ -15,7 +15,7 @@ To open Translations hub, in the main menu, click **Translations hub**, and then
 
 ![Translations hub in the main menu](img/translations_hub_menu.png "Translations hub in the main menu")
 
-Machine translation in Translations hub uses the same translation providers and language pairs as [automatic translation](translate_content.md#add-translations) of a single content item.
+Machine translation in Translations hub uses the same translation providers and language pairs as [automatic translation](translate_content.md#add-translation) of a single content item.
 Before you can use it, an administrator must [configure translation providers]([[= developer_doc =]]/translations_management/configure_translations_management/) and [set up the processing of bulk translation jobs]([[= developer_doc =]]/translations_management/configure_translations_management/#configure-translations-hub).
 
 ## Bulk translations
