@@ -160,13 +160,13 @@ This way you can add, modify or review translations in context without having to
 The back office offers several entry points where you can access the side-by-side translation view, for example:
 
 - Content item's **Translations** tab — go to **Content** -> **Content structure**, select a content item, open the **Translations** tab, and click **+ Add**.
-- Product's **Translations** tab — go to **Product catalog** -> **Products**, select a product, open the **Translations** tab, and click **+ Add**.
+- Product's **Translations** tab — go to **Products** -> **All products**, select a product, open the **Translations** tab, and click **+ Add**.
 - **Content tree** — click the three dots icon next to a content item in the content tree and, in the context menu, click **Add translation**.
 - **Content edit view** — when you choose to edit a content item and several language versions exist, the **Edit side-by-side** button is active for all languages except for the main language of the content item.
 
 ### Source and target columns
 
-Depending on [user settings](get_started.md#user-settings), the source language column appears on the left or right of the side-by-side view.
+Depending on [user settings](get_started.md#view-and-edit-user-settings), the source language column appears on the left or right of the side-by-side view.
 By default, the source is on the left.
 
 Translatable non-textual fields remain active in the translation column.
@@ -221,7 +221,7 @@ To edit a published translation of a content item:
 
 To edit a translation of a product:
 
-1. Go to **Product catalog** -> **Products**.
+1. Go to **Products** -> **All products**.
 2. Select a product and open the **Translations** tab.
 3. Next to the language version you want to edit, click the **Edit side-by-side** button.
 

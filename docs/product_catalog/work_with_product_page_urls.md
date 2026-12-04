@@ -53,7 +53,7 @@ It improves the user experience - you can understand what the product is about b
 
 To do it, follow the steps:
 
-1\. In the left panel, go to **Product catalog** -> **Products**.
+1\. In the left panel, go to **Products** -> **All products**.
 
 2\. Choose a product from the list.
 
