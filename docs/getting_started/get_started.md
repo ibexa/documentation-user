@@ -45,7 +45,7 @@ Clicking a product's icon opens that product's page.
 When you log in to [[= product_name =]] for the first time, interactive product tours may appear if the Integrated help [LTS update]([[= developer_doc =]]/ibexa_products/editions/#lts-updates) is configured in your installation.
 This in-app walkthroughs guide you through key features and help you get started quickly.
 
-You can complete each step of the onboarding tutorials, skip them entirely if you prefer to explore on your own, or restart them anytime from your [user settings](#user-settings) under the **Browsing** section.
+You can complete each step of the onboarding tutorials, skip them entirely if you prefer to explore on your own, or restart them anytime from your [user settings](#view-and-edit-user-settings) under the **Browsing** section.
 
 ### View and edit user settings
 
