@@ -105,7 +105,7 @@ To do it, click **Switch layouts** button.
 
 ### Add blocks
 
-In Page Builder you can access a toolbox of **Page blocks** — a set of blocks of content that you can add to the zones of the page.
+In Page Builder you can access a toolbox of categorized **Page blocks** — a set of blocks of content that you can add to the zones of the page.
 Each block is unique in its function and enables you to customize the content appearing on the page.
 
 Add a block by dragging it from the toolbox to an empty place on a zone.
