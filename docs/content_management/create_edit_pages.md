@@ -133,7 +133,7 @@ First, access your user settings on the right side of the top bar:
 
 ![User settings](img/user_settings.png "User settings")
 
-Then, go to **My preferences** tab, **Edit** section.
+Then, go to **Preferences** tab, **Content authoring** section.
 Here, you can find `Automatically open block settings in builder` setting, which, by default, is set up to `enabled` value.
 To change this behavior, click on **Edit** icon, find the setting, and change its value to `disabled`.
 
