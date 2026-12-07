@@ -26,7 +26,7 @@ The job runs in the background, and when it ends, you receive a notification.
 
 Each translated content item becomes a draft with the "For review" status.
 Reviewers approve or reject the drafts in the **For review** tab, one by one in the side-by-side view, or many at once.
-Other tabs list translations that became outdated because the source content was published again, accepted translations that aren't published yet, and the history of jobs, where you can follow their progress, translate failed items again, or delete a job.
+Other tabs list translations that became outdated because the source content has changed since the last translation, accepted translations that aren't published yet, and the history of jobs, where you can follow their progress, translate failed items again, or delete a job.
 
 Bulk translation doesn't include products.
 Translate products one by one, in the [side-by-side view](translate_content.md#side-by-side-translation-view).
