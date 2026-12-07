@@ -93,7 +93,8 @@ You can embed a campaign within the [Rich Text field](../content_management/crea
 To do it, insert **Campaign** content item in the Rich Text Field and choose campaign from the drop-down list.
 This list includes all campaigns available on user's Qualifio account which are active or scheduled to launch in the future.
 
-You can set the dimensions of the field in which the campaign is displayed. To do it, select units, and provide width and height values in the proper fields.
+You can set the dimensions of the field in which the campaign is displayed.
+To do it, select units, and provide width and height values in the proper fields.
 If size fields are blank, the system sets default template values. It's recommended to adjust them for better results.
 
 ![Campaign custom tag](img/campaign_custom_tag.png "Campaign custom tag")
