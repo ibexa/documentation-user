@@ -150,7 +150,7 @@ Approved translations get the "Translated" status and move to the **Translated**
 Rejected translations stay in the **For review** tab, and the rejection is counted in the [provider statistics](translation_analytics.md#provider-statistics).
 
 While the **Translated** tab lists accepted translations that aren't published yet, accepting a translation doesn't publish it.
-To publish a translation, [open the draft and publish it](#publish-translation), for example, from the content item's **Versions** tab.
+To publish a translation, [open the draft and publish it](translate_content.md#publish-translation), for example, from the content item's **Versions** tab.
 
 ## Update outdated translations
 
