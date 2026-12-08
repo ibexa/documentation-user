@@ -22,7 +22,7 @@ To create a virtual product, first, you have to create a virtual product type.
 
 2\. From the drop-down list choose "Virtual" type and click **Add**.
 
-![Creating virtual product type](virtual_product_type.png "Creating virtual product type")
+![Creating virtual product type](img/virtual_product_type.png "Creating virtual product type")
 
 3\. Fill in basic product type information.
 
@@ -37,8 +37,6 @@ To create a virtual product, first, you have to create a virtual product type.
 Virtual products are created in the same way as physical ones.
 To create a virtual product, follow the instruction in [Create and edit products](create_edit_product.md).
 While creating a product, choose the virtual product type that you have created.
-
-![Creating virtual product](virtual_product.png "Creating virtual product")
 
 ## Virtual products purchase
 

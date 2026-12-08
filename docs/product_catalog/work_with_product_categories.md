@@ -94,8 +94,6 @@ You can create or change product category relationships with products in two way
 7. Optionally, modify other product information as required.
 8. Click **Create** or **Update** to save your changes.
 
-![Adding product categories](img/product_category_selection.png "Adding product categories")
-
 !!! note "Taxonomy suggestions"
 
     If the [Taxonomy suggestions]([[= developer_doc =]]/content_management/taxonomy/taxonomy#taxonomy-suggestions) feature is enabled in your system, instead of manually browsing the product category tree and selecting categories one by one, you can click **AI Suggest category** and pick from suggestions made by the AI Assistant.

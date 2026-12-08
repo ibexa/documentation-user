@@ -24,10 +24,10 @@ See [Products]([[= developer_doc =]]/product_catalog/product_api/#products) for 
 
 2\. If you're adding a new product, click **Create** and skip to step 4.
 
+![Products list](img/products_list.png "Products list with action buttons")
+
 3\. If you're editing an existing product, in the **Category filter** tree, select a category to find your product more quickly.
 Then click the **Edit** button next to a name of the product item that you want to modify and skip to step 5.
-
-![Products list with action buttons](img/edit_product.png "Products list with action buttons")
 
 4\. From their lists, select the language and the product type, and then click the **Add** button.
 
