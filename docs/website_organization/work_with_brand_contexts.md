@@ -72,7 +72,6 @@ The information is divided into the following tabs:
 
 ![Brand context screen](img/brand_context_details.png "Brand context screen")
 
-
 ### Assign websites to brand context
 
 Each website can belong to only one brand context, and all websites in a brand context must share the same content tree root.
