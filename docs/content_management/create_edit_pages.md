@@ -105,7 +105,7 @@ To do it, click **Switch layouts** button.
 
 ### Add blocks
 
-In Page Builder you can access a toolbox of **Page blocks** — a set of blocks of content that you can add to the zones of the page.
+In Page Builder you can access a toolbox of categorized **Page blocks** — a set of blocks of content that you can add to the zones of the page.
 Each block is unique in its function and enables you to customize the content appearing on the page.
 
 Add a block by dragging it from the toolbox to an empty place on a zone.
@@ -133,11 +133,11 @@ First, access your user settings on the right side of the top bar:
 
 ![User settings](img/user_settings.png "User settings")
 
-Then, go to **My preferences** tab, **Edit** section.
+Then, go to **Preferences** tab, **Content authoring** section.
 Here, you can find `Automatically open block settings in builder` setting, which, by default, is set up to `enabled` value.
 To change this behavior, click on **Edit** icon, find the setting, and change its value to `disabled`.
 
-![User settings - blocks](img/user_settings_blocks.png "User settings - blocks settings")
+![User settings - blocks](img/user_settings_blocks.png "User settings > Preferences > Content authoring > Edit")
 
 [[= product_name =]] comes with a set of ready-to-use page blocks,
 but [developers can add their own]([[= developer_doc =]]/content_management/pages/create_custom_page_block/).
@@ -161,10 +161,11 @@ The following actions are available:
 - Move up block - allows you to change position of the block on the page by moving it up
 - Move down block - allows you to change position of the block on the page by moving it down
 - Block settings - allows you to access properties window
-- Copy - allows you to reuse a configured block across pages by using the Clipboard section.
-- Duplicate - duplicates existing block with its settings
-- Refresh - refreshes preview of the block
-- Delete - deletes existing block
+- Three dot menu:
+    - Copy - allows you to reuse a configured block across pages by using the Clipboard section.
+    - Duplicate - duplicates existing block with its settings
+    - Refresh - refreshes preview of the block
+    - Delete - deletes existing block
 
 ![Block window - size adjustment](img/block_window_size_adjust.png "Block window - size adjustment")
 
