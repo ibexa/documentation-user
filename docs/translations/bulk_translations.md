@@ -12,11 +12,15 @@ To open it, in the main menu, go to **Translations hub** -> **Translations**.
 
 The screen has the following tabs:
 
-- **Missing** - content items that don't have a published version in the selected language
-- **For review** - machine translations that wait for review
-- **Translated** - accepted translations that aren't published yet
+- **Missing** - content items that miss a language version in the selected language
+- **For review** - translations that wait for review
+- **Translated** - translations that a reviewer approved
 - **Outdated** - translations whose source content was published again after the translation
 - **History** - bulk translation jobs and their items
+
+The "Translated" status means that a translation was reviewed, not that it's published.
+A language version counts as missing until it's published, regardless of the review status of its draft.
+Therefore, a content item whose translation is approved but not published yet appears in both the **Translated** and **Missing** tabs.
 
 The **Missing**, **For review**, **Translated**, and **Outdated** tabs list only content items that you have [a permission](work_with_permissions.md) to edit in the target language.
 The **History** tab lists all jobs.
@@ -43,7 +47,9 @@ The list shows content items that don't have a published version in that languag
 
 ![Content items selected in the Missing tab](img/bulk_translation_missing_tab.png "Content items selected in the Missing tab")
 
-3\. In the **Translation setup** window, in the **Configuration** section, you can change the the source languages, for example, if you know that versions in a certain language are more recent than the default one.
+3\. In the **Translation setup** window, in the **Configuration** section, you can change the source language, for example, if you know that versions in a certain language are more recent than the default one.
+The source language must be different from the target language.
+Content items that don't have a version in the source language are left out of the job.
 
 4\. In the **Translation provider** field, check the translation provider.
 The provider assigned to the [language pair](translate_content.md#language-pairs) is pre-selected.
@@ -58,9 +64,10 @@ You can also start a job even if [no provider exists](#start-job-without-transla
 6\. Some of the selected content items already have a version in the target language, for example, because you changed the target language in the previous step.
 The **Duplicates** section lists them.
 To remove a content item from the job, click the **Remove** icon next to it.
+To remove all of them, click **Remove duplicates**.
 For the content items that you keep, the job creates a new version of the existing translation.
 
-7.\ Click **Create drafts**.
+7\. Click **Create drafts**.
 
 ![Content items with existing translations in the target language](img/bulk_translation_duplicates.png "Content items with existing translations in the target language")
 
@@ -107,13 +114,15 @@ The job details screen shows the source language, the number of items, the estim
 
 ![Job details](img/bulk_translation_job_details.png "Job details")
 
-In the job details screen, you can accept or reject many translations at once.
+In the job details screen, you can select the translations that wait for review, and approve or reject them at once.
 You can also click the three dots icon next to an item, and, depending on the item's state, select an action:
 
 - open the translation for [review](#review-translations)
 - translate the content item again, for example, when the translation has failed
 - [compare versions](work_with_versions.md#compare-versions) of the content item
 - delete the translation draft
+
+If a content item was removed after the job ended, its row is greyed out and has no actions.
 
 To translate a content item again, you must have permissions to edit it in the target language.
 If the item already has a translation draft, you also need permissions to remove versions, because the new translation replaces that draft.

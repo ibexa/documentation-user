@@ -7,6 +7,7 @@ description: Monitor translation coverage, review backlog, translation jobs, and
 The **Analytics** screen of [Translations hub](translations_hub.md) shows the state of translations in your repository.
 Localization managers use it to see how complete translations are in each language, which translations are outdated, where review work accumulates, and how well translation providers perform.
 Each figure has a link to its tab on the **Translations** screen where localization managers can take actions, for example, start a bulk translation of missing content items or review waiting drafts.
+The links open the tab with filters already set, for example, to the target language that you selected in the section, or to the job status that you clicked in the chart.
 
 To open the screen, in the main menu, go to **Translations hub** -> **Analytics**.
 
@@ -61,7 +62,7 @@ The **Provider statistics** section shows how well translation providers perform
 It includes all translations made by the providers so far, and you can limit the data presented in this section to selected providers.
 The section shows the overall figures and a chart that compares them for each provider and model:
 
-- **Modification rate** - how much of the machine-translated text reviewers changed before they approved or published the translation
+- **Modification rate** - how much of the machine-translated text reviewers changed before the translation was published
 - **Failed rate** - how many translation requests the provider failed to handle
 - **Rejection rate** - how many machine translations reviewers rejected at least once
 
@@ -76,10 +77,9 @@ The system counts the characters that reviewers added, removed, or replaced, and
 Longer texts weigh more than shorter ones.
 Formatting is ignored, the system compares the text only.
 
-The modification is measured once for each translation - when a reviewer approves or publishes it for the first time.
-Changes made later don't count.
+The modification is measured when a reviewer approves or publishes the translation, and again every time the approved draft is saved, until the translation is published.
+The measurement at publishing is the last one, and changes made after the translation is published don't count.
 Changes that a reviewer makes in the side-by-side view count only after they are saved.
-The side-by-side view saves the draft automatically every minute, so if you accept a translation less than a minute after you edit it, your last changes might not count.
 
 **Failed rate** divides the number of requests that the provider failed, for example, because the service was unavailable, the quota was exceeded, or the result was empty, by the number of all translation requests.
 Every retry counts as a separate request.
