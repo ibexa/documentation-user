@@ -44,12 +44,14 @@ To do it, [disable the Focus mode](../../getting_started/discover_ui.md#disable-
 
 You can add any content item to the Favourites list by clicking the star icon next to the content name.
 
-![Favourites icon](img/bookmark_icon.png)
+![Favourites icon](img/add_to_favourites.png)
+
+If you click the star icon again, you remove the content item from favourites.
 
 Favourites are stored per user.
-Click **Favourites** in the left menu to view your list of favourite content items.
+Click **Favourites** in the main menu to view your list of favourite content items.
 
-![Favourites screen](img/bookmarks.png)
+![Favourites screen](img/favourites.png)
 
 <!--ARCADE EMBED START--><div style="position: relative; padding-bottom: calc(51.27314814814815% + 41px); height: 0; width: 100%;"><iframe src="https://demo.arcade.software/YntAJoNhClxKurgeOXEt?embed&embed_mobile=tab&embed_desktop=inline&show_copy_link=true" title="Manage favourites" frameborder="0" loading="lazy" webkitallowfullscreen mozallowfullscreen allowfullscreen allow="clipboard-write" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; color-scheme: light;" ></iframe></div><!--ARCADE EMBED END-->
 

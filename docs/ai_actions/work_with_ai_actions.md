@@ -16,9 +16,9 @@ If AI Actions, including at least one service connector, have been configured in
     
 ## View AI actions
 
-With the right permissions, you can view all AI actions configured in the application by navigating to the Admin Panel and selecting **AI actions**.
+With the right permissions, you can view all AI actions configured in the application by navigating to the **Administration** and selecting **AI actions**.
 
-![AI actions in Admin Panel](img/ai_actions_list.png)
+![AI actions in Administration](img/ai_actions_list.png)
 
 You can narrow down the list of AI actions by filtering it by the status, either Enabled or Disabled, or by the type.
 Out of the box, there are two categories of AI actions present in the system:
@@ -63,12 +63,14 @@ You can modify the existing AI actions.
 
 - **Max tokens** - sets a maximum number of "[words](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them)" or [tokens](https://docs.claude.com/en/docs/about-claude/glossary#tokens) that can be used in a single request by both the request and the response
 
-- **Length of prompt output** -  sets a maximum number of words of the generated result
+- **Length of prompt output** -  sets a maximum number of words of the generated result.
 
 - **Temperature** - controls the randomness of the response.
 Takes a value between 0 and 2, but the usual range is between 0 and 1.
 The output is more random at higher temperatures.
 For more information, see the parameter's description in [Anthropic's glossary](https://docs.claude.com/en/docs/about-claude/glossary#temperature)
+
+- **Reasoning effort** - controls how much reasoning the model spends before answering. Short text tasks rarely need more than the lowest level.
 
 ![AI action options](img/ai_action_options.png)
 
@@ -152,8 +154,6 @@ One such example could be sending out a text for translation by one service, and
 2\. In the **AI actions** list, click **Create**.
 
 3\. In the slide-out pane, make choices like in [Create new AI actions](#create-new-ai-actions) but in the **Action handler** field, select the model that uses an [[= product_name_connect =]] scenario to process the request, for example `connect-image-to-text`, and then click **Create**.
-
-![[[= product_name_connect =]] handler](img/ai_action_connect_handler_selection.png)
 
 4\. In the **Global properties** area, set the required properties.
 

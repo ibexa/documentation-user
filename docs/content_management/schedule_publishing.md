@@ -41,7 +41,9 @@ When editing a content item, select **Publish later** in the menu on the right.
 A **Future publication settings** window is displayed.
 Choose a date and time for the content publication.
 
-If you had planned a future publication date and enter the edit mode of the same content item, you also have a new option in the menu: **Discard publish later**.
+If you choose the option to publish later, the content item is not visible in the content tree.
+To access it, in the main menu go to **Content** -> **Drafts**.
+Then enter the edit mode of the same content item - you can see a new **Discard publish later** option.
 Use it to remove the previously selected publication date.
 
 ![Discard publish later button in the menu](img/discard_publish_date.png "Discard publish later button in the menu")
@@ -57,9 +59,12 @@ When your content item is published, you can schedule a date and time for the co
 To do this, go to the **Content** tab and select **Content structure** or **Media**.
 Then, navigate to the content item that you want to hide and click **Hide** in the menu.
 
-![Hide content item modal window](content_organization/img/schedule_hiding.png "Hide content item modal window")
+![Hide content item modal window](img/schedule_hiding.png "Hide content item modal window")
 
 Once a content item is hidden, it's unavailable on the front page and inactive in the content tree.
+
+![Hide content item - message](img/hidden_message.png "Hide content item - message")
+
 This change affects the content item in all of its [locations](content_organization/manage_locations_urls.md#content-locations).
 
 ## Timeline [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
@@ -89,14 +94,15 @@ You can also use [filters](#calendar-filters) to focus on certain events display
     If the number of events to display in a selected view exceeds the configured limit, some events remain hidden.
     To view the full list of events, click **Load More**.
 
-To access the calendar features, use the following buttons:
+To access the calendar features, use the following options:
 
-|Button|Description|
-|------|-----------|
-|![Today button](img/calendar_widget_today.png)|Display the current day regardless of the view.|
-|![Arrows](img/calendar_widget_arrows.png)|Navigate through months, weeks, or days.|
-|![Toggle month/week/day](img/calendar_widget_toggler_mwd.png)|Switch between month, week, or day view.|
-|![Toggle calendar/list](img/calendar_widget_toggler_cal_list.png)|Switch between the calendar and list view.|
+A. **Today button** - to display the current day regardless of the view.
+B. **Arrows** - to navigate through months, weeks, or days.
+C. **Select month/week/day** - to switch between month, week, or day view.
+D. **Select calendar/list** - to switch between the calendar and list view.
+E. **Filters** - to filter content types by language or type.
+
+![Calendar widget - options](img/calendar_widget_options.png "Calendar widget - options")
 
 ### Calendar filters
 
@@ -133,7 +139,7 @@ These buttons are available on the **My dashboard** screen, and in the Calendar 
 |Button|Description|
 |------|-----------|
 |![Reschedule button](img/selection_action_bar_reschedule.png)|Reschedule all selected events.|
-|![Discard button](img/selection_action_bar_discard.png)|Cancel the future publication of selected events.|
+|![Cancel button](img/selection_action_bar_discard.png)|Cancel the future publication of selected events.|
 
 ### Reschedule or cancel in the dashboard
 

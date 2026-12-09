@@ -105,8 +105,8 @@ nav:
     - Recommendations:
         - Raptor integration:
             - Recommendation blocks: recommendations/raptor_integration/raptor_recommendation_blocks.md
-    - Data collection:
-        - Qualifio integration: qualifio/qualifio.md
+    - Engagement:
+        - Qualifio integration: engagement/engagement.md
     - Customer management:
         - Customer management: customer_management/customer_management.md
         - Customer Portal: customer_management/customer_portal.md

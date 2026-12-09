@@ -10,13 +10,13 @@ You can view and modify all [permissions](permission_system.md) by clicking **Ro
 
 1. Go to **Admin** -> **Roles** and click **Create**.
 1. Provide a name and click **Save and close** to see a list of policies that the role has.
-1. Click **+ Add**, select a policy from the list and click **Save and close**.
+1. Click **Create**, select a policy from the list and click **Save and close**.
 
 You then may have an option to add limitations to the policy.
 The available limitations depend on the chosen policy.
 You can then return to a list of policies by clicking **Save and close** or **Discard**.
 
-![Details of a role](img/role_details.png "Details of a role")
+![Create new role](img/create_role.png "Create new role")
 
 ## Assign a role to users
 
@@ -27,7 +27,7 @@ You can then return to a list of policies by clicking **Save and close** or **Di
 1. To discard your changes and close the window, click **Discard**.
 1. To save your changes, click **Save and close**.
 
-![Users assigned to role](img/users_assigned.png "Users assigned to role")
+![Users assigned to role](img/users_assigned.png "Assigning users to role")
 
 !!! note
 

@@ -203,7 +203,7 @@ On the **Properties** tab, set values in the following fields:
 
 - **Name** – Enter a name for the page block.
 - **Name displayed on page (optional)** - Enter a name for the block to be displayed on the page.
-- **Product code** - Enter a product code to be used as a base product or select the base product from the Product catalog.
+- **Product code** - Enter a product code to be used as a base product or select the base product from the product catalog.
 - **Recommendations limit** - Set the number of recommendations to be displayed. Default = 4.
 
 Toggle the **Show only available items** option on to display only products that are currently in stock.
@@ -231,7 +231,7 @@ On the **Properties** tab, set values in the following fields:
 
 - **Name** – Enter a name for the page block.
 - **Name displayed on page (optional)** - Enter a name for the block to be displayed on the page.
-- **Product code** - Enter a product code to be used as a base product or select the base product from the Product catalog.
+- **Product code** - Enter a product code to be used as a base product or select the base product from the product catalog.
 - **Recommendations limit** - Set the number of recommendations to be displayed. Default = 4.
 
 Toggle the **Show only available items** option on to display only products that are currently in stock.

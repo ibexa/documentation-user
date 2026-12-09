@@ -13,23 +13,21 @@ At the top of the main screen you can see a top bar.
 
 Depending on your location within the back office, it can contain the following important features:
 
-A\. Logo in the left corner, which is a direct link to the [dashboard](#dashboard)
+A\. App switcher in the top left corner (dots icon), which opens a panel with the group's products icons. Click a product icon to open the corresponding product's page. This feature is available on both the login page and the dashboard.
 
-B\. "Focus mode" badge which informs you that the [focus mode](#focus-mode) is on
+B\. Logo in the left corner, which is a direct link to the [dashboard](#dashboard)
 
-C\. Global search field that allows you to [find content](../search/search_for_content.md) by checking all searchable fields
+C\. "Focus mode" badge which informs you that the [focus mode](#focus-mode) is on
 
-D\. Drop-down that changes the [site context](#site-context)
+D\. Global search field that allows you to [find content](../search/search_for_content.md) by checking all searchable fields
 
-![Top bar with site context selector](img/top_bar.png "Top bar with site context selector")
+E\. Drop-down that changes the [site context](#site-context)
 
-E\. [Notification](notifications.md) icon that informs you about incoming assignments or requests, for example, when another user invites you to preview their work or when items are assigned for [your review](../content_management/workflow_management/editorial_workflow.md#review-queue)
+F\. **Ask AI** button that opens the chat with the AI assistant
 
-F\. App switcher which includes links to official websites of the QNTM group ecosystem companies, world-class ad-tech and mar-tech solution providers
+G\. [Notification](notifications.md) icon that informs you about incoming assignments or requests, for example, when another user invites you to preview their work or when items are assigned for [your review](../content_management/workflow_management/editorial_workflow.md#review-queue)
 
-![App switcher](img/app_switcher.png "App switcher")
-
-G\. User avatar with a drop-down menu with access to [user profile and settings](get_started.md#view-and-edit-user-profile)
+H\. User avatar with a drop-down menu with access to [user settings](get_started.md#view-and-edit-user-settings)
 
 ### Site context
 
@@ -48,25 +46,29 @@ It's the default dashboard and contains selected blocks.
 You can customize the dashboard by changing the blocks and the layout.
 For more information, see [Work with dashboard](work_with_dashboard.md).
 
+In the down right corner you can see **Ask AI** button that also opens the chat with the AI assistant.
+
 ## Main menu
 
 The main menu allows you to move between important sections of the application.
 
-![Main menu](img/side_menu.png "Main menu")
+After you log in, the sidebar navigation is expanded by default, so you can immediately see the available sections and their labels without having to select a module first.
 
-You can adjust the size of the menu sidebar.
-To do this, click on the side edge of the panel, then drag and adjust to the desired size.
-You can also hide it by clicking the button in the down right corner.
+You can expand and collapse the sidebar by clicking the Collapse / Expand icon.
+The sidebar remembers your preference (expanded or collapsed) and keeps that state as you navigate between tabs and sections in the back office.
+When you log out and log in again, the sidebar is reset to the default expanded state.
 
-![Main menu - adjust](img/menu_adjust.png "Adjust main menu or hide it")
+![Main menu - expand or collapse](expand_collapse.png "Main menu - expand or collapse")
 
 Depending on the product edition and your [permissions](../permission_management/permission_system.md), the main menu may include, for example:
 
 - **Content**, which gives you access to the content repository.
 It lets you navigate the content tree, and, for example, create, edit, move, copy, or delete content.
-- [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]] **Site management**, which enables you to create and edit block-based pages and manage multiple websites.
-- **Product catalog**, which enables you to handle products presented on the website, including their specifications and pricing.
+- [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]] **Sites**, which enables you to create and edit block-based pages and manage multiple websites.
+- **Products**, which enables you to handle products presented on the website, including their specifications and pricing.
 - **Admin**, which is the administration panel where you can manage, for example, Users, Sections, or permissions.
+
+Under the **Content**, **Sites**, and **Products** sections, you can find a **Configuration** group with additional subsections related to each main area (such as **Product types**, **Content types**, or **Object states**).
 
 ## Content tree
 
@@ -88,6 +90,8 @@ Then, select a file you want to copy or move and click the corresponding button 
 The Content Browser window opens, and you can select the new destination of the selected file or its copy.
 
 ![Content Browser](img/udw.png "Content Browser")
+
+At the left-bottom corner you can see a number of selected items.
 
 With the **Content Browser**, you can switch between the Grid, Panels and Tree views to navigate through the content of the website.
 Depending on your permissions, you might be able to see the regular content, media, forms, site skeletons, and user accounts.
@@ -172,5 +176,3 @@ Help center is enabled by default, but you can toggle it in [user settings](get_
 It may happen that the help icon overlaps with other interface elements that you want to interact with.
 In such case, hover over the help icon and click the X icon to dismiss it.
 The help icon reappears when you reload the screen.
-
-![Help obstructs UI](img/help_obstructs.png "Help obstructs UI")

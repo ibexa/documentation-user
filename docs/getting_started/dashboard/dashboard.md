@@ -15,8 +15,6 @@ Default dashboard in [[= product_name_headless =]] contains the following blocks
 - [My content](dashboard_block_reference.md#my-content-block)
 - [Common content](dashboard_block_reference.md#common-content-block)
 
-![Dashboard - Headless edition](dashboard_headless.png "Default dashboard in Headless edition")
-
 You can return to the **Dashboard** screen from any other page by clicking the [[= product_name =]] logo on the left of the top bar, or the home icon in the main menu.
 
 ![Dashboard icon](dashboard_icon.png)

@@ -116,7 +116,7 @@ You can choose everyone, or select one or more customer groups.
 
     ![Customer selection](discounts_select_customers.png)
 
-5. In the **Products** screen, select products that the discount applies to. You can choose between:
+5. In the **All products** screen, select products that the discount applies to. You can choose between:
 
     - all products from the catalog, for example, to clear stock before the end of year
     - products from a specific category, for example, promotional gadgets for company partners

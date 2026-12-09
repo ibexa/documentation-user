@@ -71,8 +71,6 @@ Expand the **Select blocks** section and select page blocks that you want to be 
 
 Now, only selected page blocks are available in the edit mode.
 
-![Page blocks menu](img/page_blocks_toolbar_selected_blocks.png "Page blocks menu")
-
 !!! caution
 
     When you deselect blocks, any related blocks that are included in the page hide as well.

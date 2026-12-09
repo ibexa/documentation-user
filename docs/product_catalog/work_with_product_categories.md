@@ -4,7 +4,7 @@ description: You can create a structure of tags that can be assigned to products
 
 # Work with product categories
 
-[Product](products.md) categories are organized into a Category tree, which you can access from the **Product catalog** panel.
+[Product](products.md) categories are organized into a Category tree, which you can access from the **Products** panel.
 The **Categories** screen is where you manually create a hierarchy of categories and manage category entries.
 
 ![Product category tree](img/product_categories.png "Product category tree")
@@ -35,7 +35,7 @@ The field could be absent if product types were migrated from an older version o
 
 Depending on your permissions, you might be able to verify the presence of the field and add the field yourself:
 
-1. In the left panel, click **Product catalog** -> **Product Types** to open a list of available product types.
+1. In the left panel, click **Products** -> **Product types** to open a list of available product types.
 2. Click the **Edit** icon next to a name of the product type that you want to review.
 3. In the **Editing Product Type** modal, check whether the **Field definitions** area contains the **Categories** field of *Taxonomy Entry Assignment* type.
     1. If the field is present, click **Delete draft** and skip the remaining steps.
@@ -61,7 +61,7 @@ You can now add product categories and then create relationships between product
 
 Similarly to other items in [[= product_name =]], you add product categories either by clicking the **Create** button, or directly in the product category tree:
 
-1. In the left panel, click **Product catalog** -> **Categories** to navigate to the product category tree.
+1. In the left panel, click **Products** -> **Categories** to navigate to the product category tree.
 2. To add a category using the **Create** button, in the category tree, select the category to which you want to add a child category. After the details of the selected category are loaded, click the **Create** button and skip to step 4.
 3. To add a category directly in the category tree, click the three dots icon next to the category to which you want to add a child category. In the context menu, click **Add**.
 4. In the product category editing modal, make the following settings:
@@ -85,7 +85,7 @@ You can create or change product category relationships with products in two way
 
 ### Assign product categories by editing product details
 
-1. In the left panel, click **Product catalog** -> **Products** to navigate to the product list.
+1. In the left panel, click **Products** -> **All products** to navigate to the product list.
 2. To create a new product item, click the  **Create** button, select the product types with product categories enabled, and click **Add**. Then skip to step 4.
 3. To edit an existing product item, click the **Edit** icon next to a name of the Product item that you want to modify.
 4. In the product editing modal, go to the **Product category** area and click the **Select product categories** button.
@@ -93,8 +93,6 @@ You can create or change product category relationships with products in two way
 6. Click **Select** to close the pop-up window.
 7. Optionally, modify other product information as required.
 8. Click **Create** or **Update** to save your changes.
-
-![Adding product categories](img/product_category_selection.png "Adding product categories")
 
 !!! note "Taxonomy suggestions"
 
@@ -104,7 +102,7 @@ You can create or change product category relationships with products in two way
 
 ### Assign products by editing product category details
 
-1. In the left panel, click **Product catalog** -> **Categories** to navigate to the product category tree.
+1. In the left panel, click **Products** -> **Categories** to navigate to the product category tree.
 2. In the product category tree, select a category and go to the **Products** tab.
 3. To assign products to the current category:
     1. Click the **Assign** button.

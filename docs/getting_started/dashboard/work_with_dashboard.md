@@ -21,10 +21,6 @@ To customize the dashboard, on the main page, click **Customize dashboard**.
 
 ![Customize dashboard](customize_dashboard.png "Customize dashboard")
 
-If the banner is closed, click the three dots icon, and use the **Customize dashboard** action.
-
-![Customize dashboard - three dots icon](customize_dashboard_icon.png "Customize dashboard - three dots icon")
-
 This action opens an online editor - Dashboard Builder.
 
 ![Dashboard Builder](dashboard_builder.png "Dashboard Builder")
@@ -41,15 +37,15 @@ B. Dashboard blocks / Structure view toolbox
 
 C. Buttons:
 
-|Name|Icon|Use|
-|--------|-----------|---------|
-|Fields|![Fields](dashboard_fields.png)|Edit dashboard name.|
-|Switch layout|![Switch layout](dashboard_switch_layout.png)|Switch layout for the dashboard.|
-|Undo|![Undo](dashboard_undo.png)|Undo latest change.|
-|Redo|![Redo](dashboard_redo.png)|Redo latest change.|
-|Structure view|![Structure view](dashboard_structure_view.png)|Access **Structure view** toolbox.|
-|Dashboard blocks|![Dashboard blocks](dashboard_blocks.png)|Access **Dashboard blocks** toolbox.|
-|Side moving|![Side moving](dashboard_side_moving.png)|Move toolbox to the other side of the screen.|
+![Dashboard buttons](dashboard_buttons.png)
+
+- **Fields** - edit dashboard name.
+- **Switch layout** - switch layout for the dashboard.
+- **Undo** - undo latest change.
+- **Redo** - redo latest change.
+- **Structure view** - access **Structure view** toolbox.
+- **Dashboard blocks** - access **Dashboard blocks** toolbox.
+- **Side moving** - move toolbox to the other side of the screen.
 
 Dashboard Builder has two main toolboxes that you can use while creating a dashboard:
 

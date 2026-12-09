@@ -45,8 +45,6 @@ This value is then displayed during checkout and added to the total order amount
 
 1\. In the left panel, go to **Commerce** -> **Shipping methods**.
 
-![Shipping methods list](shipping_methods_list.png)
-
 2\. Use the search field and filters to find the shipping method that you intend to edit or delete.
 
 3\. Click the **Edit** button next to the method in the list.
