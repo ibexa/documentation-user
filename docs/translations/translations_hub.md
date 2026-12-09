@@ -52,6 +52,7 @@ What they can see and do there depends on their [permissions](work_with_permissi
 
 - the lists of content items on the **Translations** screen, and the analytics figures about translations waiting for review, include only content items that the user can edit in the target language
 - the **History** tab lists all bulk translation jobs, regardless of who started them
+- to start a bulk translation job, the user needs the permission to edit the content items in the target language and to view their versions, because the job runs with the user's permissions, creates drafts, and reads them
 - to approve or reject a translation, the user needs the permission to edit the content item in the target language
 - to translate a content item again, the user needs the permission to edit the content item in the target language
 - to delete a job, the user must be able to edit all the content items in the job

@@ -127,6 +127,8 @@ If a content item was removed after the job ended, its row is greyed out and has
 To translate a content item again, you must have permissions to edit it in the target language.
 If the item already has a translation draft, you also need permissions to remove versions, because the new translation replaces that draft.
 
+Starting, completing, failing, and deleting a job are also recorded in [Recent activity](recent_activity.md).
+
 ### Delete translation jobs
 
 To delete a job, in the **History** tab, click the **Delete** icon next to it, and confirm.
