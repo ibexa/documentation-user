@@ -9,6 +9,12 @@ month_change: false
 It gives you the ability to use multiple tools to engage your audiences.
 You can use interactive content to build relationships and collect important data, for example, a list of recent orders, or personal information about customers.
 
+## Request [[= product_name_engage =]]
+
+To use [[= product_name_engage =]], you must make arrangements with [[= product_name =]] to define the initial configuration.
+[[= product_name_base =]] team creates and provides user account.
+An invitation link is sent during the setup process.
+
 ## Welcome page
 
 When you click **Engagement** in the main menu, the welcome page opens and displays the current activation state and options for managing your campaigns.
