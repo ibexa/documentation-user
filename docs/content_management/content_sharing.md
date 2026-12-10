@@ -41,7 +41,7 @@ To confirm the provided email address, press the **Enter** key on your keyboard.
 
 After you invite the user by clicking the **Invite** button, they appear in the **People with access** list.
 In the same pop-up window, you can remove access for specific user.
-To do it, click the **Arrow symbol** and select **Remove**.
+To do it, click the **Arrow symbol** and select **Remove access**.
 
 ![Change access](img/change_access.png)
 
@@ -60,14 +60,13 @@ After you invite users to a collaboration session, they receive a notification:
 
 ![Notification - internal user](img/internal_notification.png)
 
-Collaboration session begins when the first invited user accepts the invitation and joins the session, and ends when the owner performs one of the following action:
+Collaboration session begins when the first invited user accepts the invitation and joins the session, and ends when the owner performs one of the following actions:
 
-- save and close
 - publish the content (including "Publish later" option)
-- delete content draft
-- discard
+- delete the content draft
+- discard the draft
 - move the draft in the workflow
-- end collaboration session
+- click **End collaboration** in the editing screen
 
 Apart from clicking an invitation, internal users can also join a collaboration session using the **Join** button:
 
@@ -77,6 +76,9 @@ Apart from clicking an invitation, internal users can also join a collaboration 
 
 Invited users who join the session see the preview of the draft.
 The owner of the draft is taken to the editing screen instead.
+
+If the session has ended because the content was published, users who try to join it see a message and are taken to the published content item.
+If the draft was deleted or moved to trash, they see a message and are taken to the dashboard.
 
 Each user can leave the collaboration session or rejoin it at any moment.
 
