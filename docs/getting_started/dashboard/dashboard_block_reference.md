@@ -9,7 +9,7 @@ The following blocks are available in [[= product_name =]]:
 |Block|Description|
 |-----|-----------|
 |[Common content](#common-content-block)|Displays a list of content items created by all members of the organization that the user belongs to.|
-|[Ibexa News](#ibexa-news-block)|Displays a list of recent blog posts or articles published at [ibexa.co blog](https://www.ibexa.co/blog) (product related).|
+|[Ibexa News](#ibexa-news-block)|Displays a list of recent blog posts or articles published at [ibexa.ai blog](https://ibexa.ai/en/blog) and [cohesivo.com blog](https://cohesivo.com/en/blog) (product related).|
 |[My content](#my-content-block)|Displays a list of content items created by the user who is currently logged in.|
 |[Products by category](#products-by-category-block)|Displays a chart presenting products by their category.|
 |[Products with lowest stock](#products-by-category-block)|Displays a table presenting products with the lowest stock.|

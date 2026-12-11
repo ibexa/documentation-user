@@ -5,7 +5,7 @@ month_change: false
 
 # [[= pim_product_name =]] integration
 
-[[= product_name =]] can be connected to [[[= pim_product_name =]]](https://www.quable.com/en) as an external product information management (PIM) system.
+[[= product_name =]] can be connected to [[[= pim_product_name =]]](https://quable.com/en) as an external product information management (PIM) system.
 Once configured, [[= pim_product_name =]] becomes the central place for managing product data.
 All product information is maintained in [[= pim_product_name =]] and automatically made available in [[= product_name =]].
 
