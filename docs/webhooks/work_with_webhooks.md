@@ -1,5 +1,6 @@
 ---
 description: Create webhooks that notify external systems about content changes, and monitor their deliveries.
+edition: lts-update
 month_change: true
 ---
 

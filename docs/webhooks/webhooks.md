@@ -1,5 +1,6 @@
 ---
 description: Learn how webhooks notify external systems about changes in your content.
+edition: lts-update
 month_change: true
 ---
 
