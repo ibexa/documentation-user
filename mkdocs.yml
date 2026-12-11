@@ -39,7 +39,6 @@ nav:
             - Create and edit pages: content_management/create_edit_pages.md
             - Block reference: content_management/block_reference.md
         - Preview content items: content_management/preview_content_items.md
-        - Translate content: content_management/translate_content.md
         - Work with forms: content_management/work_with_forms.md
         - Taxonomy management:
             - Taxonomy: content_management/taxonomy/taxonomy.md
@@ -58,6 +57,11 @@ nav:
     - AI Actions:
         - AI Actions: ai_actions/ai_actions.md
         - Work with AI Actions: ai_actions/work_with_ai_actions.md
+    - Translations:
+        - Translate content: translations/translate_content.md
+        - Translations hub: translations/translations_hub.md
+        - Work with bulk translations: translations/bulk_translations.md
+        - Translation analytics: translations/translation_analytics.md
     - Product catalog:
         - Product catalog: product_catalog/product_catalog.md
         - Quable integration: product_catalog/quable_integration.md
@@ -116,6 +120,10 @@ nav:
     - Website organization:
         - Multisite: website_organization/multisite.md
         - Work with sites: website_organization/work_with_sites.md
+        - Brand context:
+            - Brand context: website_organization/brand_context.md
+            - Work with brand contexts: website_organization/work_with_brand_contexts.md
+            - Work with brand context attributes: website_organization/work_with_brand_context_attributes.md
     - Permissions and users: 
         - Permission system: permission_management/permission_system.md
         - Work with permissions: permission_management/work_with_permissions.md

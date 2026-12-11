@@ -59,7 +59,7 @@ On other tabs within this screen you can see:
 
 ### Add translations
 
-If your store supports multiple languages and you want different discount names and/or descriptions to appear to customers from different markets, while [viewing discount details](#view-discount-details), you can go to the **Translations** tab and [add translations](../../content_management/translate_content.md#add-translations).
+If your store supports multiple languages and you want different discount names and/or descriptions to appear to customers from different markets, while [viewing discount details](#view-discount-details), you can go to the **Translations** tab and [add translations](../../translations/translate_content.md#add-translation).
 
 ## Create new discount
 
