@@ -129,6 +129,9 @@ nav:
         - Work with permissions: permission_management/work_with_permissions.md
         - Manage users: user_management/manage_users.md
         - Recent activity: recent_activity/recent_activity.md
+    - Webhooks:
+        - Webhooks: webhooks/webhooks.md
+        - Work with webhooks: webhooks/work_with_webhooks.md
     - User paths:
         - Explorer: persona_paths/explorer.md
         - Administrator: 
