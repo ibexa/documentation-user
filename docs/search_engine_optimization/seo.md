@@ -23,7 +23,7 @@ After you define the tags for your content, they're rendered as part of the `<HE
 
 - `Title` is displayed as a prominent heading in the search. You want to make it relevant and attractive for users to click on.
 It represents the title of the content item that you want to promote.
-- `Description` appears next to or below the title. Here you tell visitors what the content is about.
+- `Description` appears next to or below the title. Here you tell visitors what the content is about.
 Your goal is to optimize it for better visibility both on desktop and mobile.
 It represents a summary of your content item.
 - `Keywords` can help the search engine position the results.
