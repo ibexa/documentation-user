@@ -9,7 +9,7 @@ The following blocks are provided with a clean installation of [[= product_name 
 |Block|Description|
 |-----|-----------|
 |[Common content](#common-content-block)|Displays a list of content items created by all members of the organization that the user belongs to.|
-|[Ibexa News](#ibexa-news-block)|Displays a list of recent blog posts or articles published at [ibexa.co blog](https://www.ibexa.co/blog) (product related).|
+|[Ibexa News](#ibexa-news-block)|Displays a list of recent blog posts or articles published at [ibexa.ai blog](https://ibexa.ai/en/blog) and [cohesivo.com blog](https://cohesivo.com/en/blog) (product related).|
 |[My content](#my-content-block)|Displays a list of content items created by the user who is currently logged in.|
 |[Orders by status](#orders-by-status-block)|Displays a chart presenting orders and their status.|
 |[Products by category](#products-by-category-block)|Displays a chart presenting products by their category.|
@@ -34,7 +34,7 @@ On the **Properties** tab, set values in the following fields:
 
 On the **Design** tab, in the **View** field, select the layout to be used to present a list of content and submit your changes.
 
-## Ibexa News block [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+## Ibexa News block
 
 Presents a list of recent blog posts or articles published at `ibexa.co` blog (product related).
 It includes title, image, publication date, and link to article details.
@@ -57,7 +57,7 @@ On the **Properties** tab, set values in the following fields:
 
 On the **Design** tab, in the **View** field, select the layout to be used to present a list of content and submit your changes.
 
-## Orders by status block [[% include 'snippets/commerce_badge.md' %]]
+## Orders by status block [[% include 'snippets/commerce_sdk_badge.md' %]]
 
 Displays a chart presenting orders split by status, with their number and percentage.
 
@@ -69,7 +69,7 @@ On the **Properties** tab, set values in the following fields:
 
 On the **Design** tab, in the **View** field, select the layout to be used to present a list of orders and submit your changes.
 
-## Products by category block [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+## Products by category block
 
 Displays a chart presenting the products split by category, together with the percentage.
 
@@ -83,7 +83,7 @@ On the **Design** tab, in the **View** field, select the layout to be used to pr
 
 This block is not supported when you use [[[= pim_product_name =]]](../../product_catalog/quable_integration.md) as the source of product information.
 
-## Products with lowest stock block [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+## Products with lowest stock block
 
 Displays a table of products with the lowest stock.
 Products are sorted based on Stock value (sorted from lowest to highest stock).
@@ -100,7 +100,7 @@ On the **Design** tab, in the **View** field, select the layout to be used to pr
 
 This block is not supported when you use [[[= pim_product_name =]]](../../product_catalog/quable_integration.md) as the source of product information.
 
-## Quick actions block [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+## Quick actions block
 
 Displays selected mostly used actions and shortcuts, for example, **Create content**.
 
@@ -111,7 +111,7 @@ On the **Properties** tab, set values in the following fields:
 
 On the **Design** tab, in the **View** field, select the layout to be used to present a list of quick actions and submit your changes.
 
-## Recent activity block [[% include 'snippets/experience_badge.md' %]] [[% include 'snippets/commerce_badge.md' %]]
+## Recent activity block
 
 Displays a list of recent activity of all or selected users.
 It also includes a link to view all activities available in Admin tab.
@@ -131,7 +131,7 @@ On the **Properties** tab, set values in the following fields:
 
 On the **Design** tab, in the **View** field, select the layout to be used to present a list of content items for review and submit your changes.
 
-## Recent orders block [[% include 'snippets/commerce_badge.md' %]]
+## Recent orders block [[% include 'snippets/commerce_sdk_badge.md' %]]
 
 Displays a table presenting recent orders with the newest creation date/recently placed.
 

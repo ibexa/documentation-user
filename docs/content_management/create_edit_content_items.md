@@ -27,7 +27,7 @@ month_change: true
 
     !!! note
 
-        If you're using [[= product_name_exp =]] or [[= product_name_com =]], the options include forms and pages.
+        The options include forms and pages.
         You then [build forms](work_with_forms.md) and [create pages](create_edit_pages.md) in their respective specialist tools.
 
 1. [Fill in the fields](#edit-new-or-existing-content-items) of the content item.
@@ -124,12 +124,6 @@ Each of these elements can have its own settings, such as text formatting.
 The option bar also lets you reorder or remove any elements in the Rich Text field.
 
 <!--ARCADE EMBED START--><div style="position: relative; padding-bottom: calc(51.27314814814815% + 41px); height: 0; width: 100%;"><iframe src="https://demo.arcade.software/wkdL1r9PRunTeF6hPtEs?embed&embed_mobile=tab&embed_desktop=inline&show_copy_link=true" title="Online Editor - work in Rich Text field" frameborder="0" loading="lazy" webkitallowfullscreen mozallowfullscreen allowfullscreen allow="clipboard-write" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; color-scheme: light;" ></iframe></div><!--ARCADE EMBED END-->
-
-#### Collaborative editing
-
-Rich Text fields allow multiple users to edit the content simultaneously thanks to the [Collaborative editing feature](collaborative_editing.md).
-When creating a new content item, the owner can invite other users, both internal and external, to collaborate on the content.
-Invited users can either edit the Rich Text fields or only preview the content (for example, for review purposes), depending on the access permissions granted.
 
 #### Edit embedded content items
 
@@ -248,7 +242,7 @@ When response is displayed on the screen, depending on whether you are satisfied
 
 !!! note
 
-    This custom tag is in an opt-in bundle, to use it, install `ibexa/connector-seenthis` bundle first.
+    This custom tag requires the SeenThis! connector [add-on]([[= developer_doc =]]/ibexa_products/cohesivo_products/#add-ons).
 
 Use SeenThis! tag to enable displaying of video with maximum quality regardless of connection and server integration.
 

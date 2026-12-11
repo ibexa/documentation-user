@@ -1,12 +1,11 @@
 ---
 description: Recommendation Page Builder blocks - Raptor integration.
-edition: experience
 month_change: true
 ---
 
 # Recommendation block reference
 
-The [[[= product_name_cdp_base =]]](https://www.raptorservices.com/) integration add-on introduces a set of recommendation blocks.
+The [[[= product_name_cdp_base =]]](https://raptorservices.com/en) integration add-on introduces a set of recommendation blocks.
 These blocks are available in [Page Builder](create_edit_pages.md#page-builder-interface) and can be configured to control their behavior and output.
 
 ![Recommendation blocks](img/recommendation_blocks.png)
