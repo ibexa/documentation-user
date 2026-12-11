@@ -16,7 +16,7 @@ To open the screen, in the main menu, go to **Translations hub** -> **Analytics*
 Analytics count translations of content items in the content structure, one for each content item and target language.
 A content item counts only for languages other than its main language.
 
-Which content and languages fall within the scope of analytics depends on the [**Context**](discover_ui.md#site-context) drop-down list in the top bar:
+Which content and languages fall within the scope of analytics depends on the [**Context**](discover_ui.md#context) drop-down list in the top bar:
 
 - when you select a website, the scope is the content of that website and the languages that it uses
 - when you don't select any website, the scope is the whole content structure and all languages in the repository

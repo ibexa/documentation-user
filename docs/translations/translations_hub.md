@@ -42,7 +42,7 @@ For more information, see [Translation analytics](translation_analytics.md).
 
 ## Translations hub in multisite installations
 
-When you select a website in the [**Context**](discover_ui.md#site-context) drop-down list in the top bar, the **Analytics** screen covers only the content and languages of that website.
+When you select a website in the [**Context**](discover_ui.md#context) drop-down list in the top bar, the **Analytics** screen covers only the content and languages of that website.
 The **Translations** screen doesn't depend on the site context and always lists content from the whole content structure.
 
 ## Permissions
