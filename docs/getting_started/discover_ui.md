@@ -21,7 +21,9 @@ C\. "Focus mode" badge which informs you that the [focus mode](#focus-mode) is o
 
 D\. Global search field that allows you to [find content](../search/search_for_content.md) by checking all searchable fields
 
-E\. Drop-down that changes the [site context](#site-context)
+E\. **Context** drop-down list that changes the [website that you work with](#context)
+
+![Top bar with the Context drop-down list](img/top_bar.png "Top bar with the Context drop-down list")
 
 F\. **Ask AI** button that opens the chat with the AI assistant
 
@@ -29,12 +31,17 @@ G\. [Notification](notifications.md) icon that informs you about incoming assign
 
 H\. User avatar with a drop-down menu with access to [user settings](get_started.md#view-and-edit-user-settings)
 
-### Site context
+### Context
 
-Site context is the currently selected website configuration that is used in the back office when you browse content and render [previews](preview_content_items.md).
-
-In [multisite](multisite.md) installations, when you change the site context, it results in the [content tree](#content-tree) showing content items that belong to the selected website.
+With the **Context** drop-down list, you can select the website that you work with in the back office.
+In [multisite](multisite.md) installations, when you select a website, the [content tree](#content-tree) shows content items that belong to that website, [previews](../content_management/preview_content_items.md) use its configuration, and the language of new content items defaults to its main language.
 The appearance of content items can also change if they use different designs or languages depending on the [SiteAccess](multisite.md#siteaccess) settings.
+
+In the list, websites are grouped by [brand context](../website_organization/brand_context.md).
+If the selected website belongs to a brand context, AI actions also follow the guidelines of that brand context.
+
+To work with all content that you have access to, select **All brand context**.
+Some features, for example, brand guidelines for AI actions, aren't available until you select a website.
 
 ## Dashboard
 
@@ -60,7 +67,7 @@ When you log out and log in again, the sidebar is reset to the default expanded 
 
 ![Main menu - expand or collapse](expand_collapse.png "Main menu - expand or collapse")
 
-Depending on the product edition and your [permissions](../permission_management/permission_system.md), the main menu may include, for example:
+Depending on your [permissions](../permission_management/permission_system.md), the main menu may include, for example:
 
 - **Content**, which gives you access to the content repository.
 It lets you navigate the content tree, and, for example, create, edit, move, copy, or delete content.
@@ -119,7 +126,7 @@ If you need access to certain settings or technical details, you can [disable th
 ![Dark theme for content tree](img/FM_dark_content_tree.png "Dark theme for content tree")
 
 - **Content item view**
-: If you select a specific [SiteAccess](multisite.md#siteaccess) from the **Site context** drop-down list on the right side of the top bar and then browse content items in content tree, they're displayed in full view, with a limited set of actions available.
+: If you select a specific [SiteAccess](multisite.md#siteaccess) from the **Context** drop-down list on the right side of the top bar and then browse content items in content tree, they're displayed in full view, with a limited set of actions available.
 To display the content item details view with more actions, click **Exit full view**.
 
 ![Content item in full view](img/FM_content_item_full_view.png "Content item in full view")
@@ -152,9 +159,9 @@ Focus mode is enabled by default when you first log into [[= product_name =]], b
 
 ![Focus mode switch](img/FM_switch.png "Focus mode switch")
 
-## Help center [[% include 'snippets/lts-update_badge.md' %]]
+## Help center
 
-If the Integrated help [LTS update]([[= developer_doc =]]/ibexa_products/editions/#lts-updates) has been configured in your application, you may notice that the ![Help center](about-info.png){.inline-image} icon appears at the bottom right of multiple screens.
+If [Integrated help]([[= developer_doc =]]/administration/back_office/integrated_help/) is enabled in your application, you may notice that the ![Help center](about-info.png){.inline-image} icon appears at the bottom right of multiple screens.
 Click it to access documentation, trainings, and other relevant resources straight from the back office.
 Help center is also [another place]([[= developer_doc =]]/administration/admin_panel/system_information_admin_panel/) where you can check the [[= product_name =]] version that you're on.
 
