@@ -4,37 +4,20 @@ description: Create multiple language versions of content items and products.
 
 # Translate content
 
-The content on your website can be translated into different languages.
+The content on your website can be translated into languages that are [set up in the system](#add-website-languages).
 Each content item can have different language versions.
-The version visible to a visitor depends on the way your installation is set up (see [SiteAccess concept](multisite.md#siteaccess)).
+Versions visible to a visitor depend on what languages are enabled for a [specific website](work_with_sites.md).
+
+This page describes how to translate content items and products one by one.
+To translate many content items at once, use [bulk translation](bulk_translations.md) in the [Translations hub](translations_hub.md).
 
 [[= product_name =]] offers a [side-by-side translation view](#side-by-side-translation-view) that displays the source and target languages simultaneously.
 It makes it easier for you to provide, edit, and review translations.
 
-You can also translate your content translated automatically by using an external translation service.
-Automatic translation requires [configuration]([[= developer_doc =]]/multisite/translations_management/configure_translations_management) before you can use it.
+You can also have your content translated automatically by an external translation service, and then review the result.
+Automatic translation requires [configuration]([[= developer_doc =]]/translations_management/configure_translations_management) before you can use it.
 
-## Add website languages
-
-You can only add translations in languages that have been set up in the **Admin** panel.
-If your user [role](work_with_permissions.md) has the right permissions, you can add a new language.
-To do it, go to the **Admin** panel, open the **Languages** tab, and click **Add language**.
-
-Every new language must have a name and a language code written in the xxx-XX format, for example, eng-US, fre-FR, or nor-NO.
-After adding a language, you may have to reload the application to be able to use it.
-
-!!! note "Website configuration"
-
-    Depending on the way the website is set up, additional configuration may be necessary for the new translations to be displayed properly.
-    Contact your administrator and inform them that you need to add a new language to the website.
-
-    For example, you can only preview content items translated to languages that have a corresponding website configured in that language.
-
-    ![Preview limitation](img/translation_preview_impossible.png "Preview limitation")
-
-    For more information, see [Developer Documentation on language versions]([[= developer_doc =]]/multisite/languages/languages/).
-
-## Add translations
+## Add translation
 
 1\. Either click **+ Add** in the content item's or product's **Translations** tab, or **Add translation** in the content tree.
 
@@ -72,74 +55,10 @@ Depending on whether you choose to use automatic translations, target fields can
 
 5\. When you work with a product, **Save and close** publishes the translation and **Discard** removes it completely.
 
-6\. When you work with other content items, you have multiple options to quit editing and preserve the translation, while **Delete draft** removes it completely.
+6\. When you work with other content items, you have multiple options to quit editing and preserve the translation, for example, [publish it](#publish-translation) or save it as a draft, while **Delete draft** removes it completely.
 
 Every time you add or edit a translation, a new version of the content item is created,
 the same way as when editing only one language.
-
-## Translation comparison
-
-You can compare different versions of the translations of the content item.
-
-1\. [Disable the Focus mode](../getting_started/discover_ui.md#disable-focus-mode).
-
-2\. In the left panel, go to **Content** -> **Content structure**. Then select a content item.
-
-3\. Go to **Versions** tab and click the **Version compare** icon: ![Version Compare Icon](img/version_compare_icon.png){.inline-image}.
-
-4\. In the **Comparing versions** screen, use the switcher in the top right corner, and click the split view:
-
-![View switcher](img/view_switcher.png "View switcher")
-
-5\. From the drop-downs, select two different language versions of the same content item.
-The screen refreshes to display the side by side view of its fields.
-
-![Compare translations screen](img/compare_translations.png "Compare translations screen")
-
-For more information, see [Work with versions](work_with_versions.md#compare-versions).
-
-## Manage translation services and language pairs
-
-If you have Administrator permissions, you can enable and disable translation services and assign them to language pairs.
-Enabling at least one translation service is required before the editors can use automatic translation.
-
-### Translation services
-
-To see the translation services that are available in your system, go to **Admin** -> **Languages** -> **Translation services** tab.
-
-The tab lists all translation services that have been [configured by the developer]([[= developer_doc =]]/multisite/translations_management/configure_translations_management/#configure-translation-providers).
-Each service shows its name, vendor, and whether it's enabled.
-Disabled services don't appear as choices in the **Create a new translation** modal.
-
-!!! note "Permission to use AI actions"
-
-    AI-based translation services require that policies related to [AI actions](work_with_ai_actions.md) are assigned to user roles.
-    If an editor can't see AI-based services in the drop-down on the **Create a new translation** modal, check if the right permissions are granted in their role definition.
-
-### Language pairs
-
-To manage language pairs, go to **Admin** -> **Languages** -> **Language pairs** tab.
-
-A language pair setting decides which translation service is used by default when an editor translates from one specific language to another.
-When an editor opens the **Create a new translation** modal and selects a source and target language, a matching translation service gets pre-selected.
-The editor can override this selection.
-
-To add a language pair, click **+ Add language pair**, and then:
-
-1. Select a source language.
-2. Select one or more target languages.
-3. Select a translation service.
-4. Click **Save and close**.
-
-![Creating a language pair](img/translations_management_language_pairs.png "Creating a language pair")
-
-This creates one language pair per selected target language.
-
-!!! note "Existing language pairs"
-
-    If a language pair for a given source-to-target combination already exists, even for a disabled translation service, you cannot create another one with a different service.
-    Edit the existing language pair instead.
-    To do it, you may need to temporarily re-enable the disabled services, so that all language pairs appear on the screen.
 
 ## Side-by-side translation view
 
@@ -159,10 +78,10 @@ This way you can add, modify or review translations in context without having to
 
 The back office offers several entry points where you can access the side-by-side translation view, for example:
 
-- Content item's **Translations** tab — go to **Content** -> **Content structure**, select a content item, open the **Translations** tab, and click **+ Add**.
-- Product's **Translations** tab — go to **Product catalog** -> **Products**, select a product, open the **Translations** tab, and click **+ Add**.
-- **Content tree** — click the three dots icon next to a content item in the content tree and, in the context menu, click **Add translation**.
-- **Content edit view** — when you choose to edit a content item and several language versions exist, the **Edit side-by-side** button is active for all languages except for the main language of the content item.
+- Content item's **Translations** tab - go to **Content** -> **Content structure**, select a content item, open the **Translations** tab, and click **+ Add**.
+- Product's **Translations** tab - go to **Product catalog** -> **Products**, select a product, open the **Translations** tab, and click **+ Add**.
+- **Content tree** - click the three dots icon next to a content item in the content tree and, in the context menu, click **Add translation**.
+- **Content edit view** - when you choose to edit a content item and several language versions exist, the **Edit side-by-side** button is active for all languages except for the main language of the content item.
 
 ### Source and target columns
 
@@ -241,7 +160,7 @@ This opens the existing draft in the side-by-side translation view, so you can r
 !!! tip
 
     Products don't have draft translations.
-    Product translations are published instantly when you click **Save and close** in the editing window.
+    Product translations are published when you click **Save and close**.
 
 ## Review automatic translation
 
@@ -252,6 +171,9 @@ Such drafts are marked with one of the following badges:
 - **Translated** — the translation has been accepted.
 
 Draft translations that you translated yourself rather than automatically don't have a badge.
+
+You can also find all machine translations that wait for review, including drafts created by bulk translation jobs, in the **For review** tab of [Translations hub](bulk_translations.md).
+There, you can approve or reject many translations at once.
 
 ![Review status badges in the Versions tab](img/translations_review_status.png "Review status badges in the Versions tab")
 
@@ -280,5 +202,109 @@ On the review banner, click **Accept** to mark the translation as reviewed and a
 The review banner disappears permanently and the status changes from **For review** to **Translated**.
 
 Accepting a translation of a content item does not mean that it's published.
-You still need to save and publish the draft.
+You still need to [publish the draft](#publish-translation).
 You can also close the draft without publishing.
+
+## Publish translation
+
+A translation of a content item becomes visible on the website only after you publish it.
+Until then, it remains a draft, even if the translation was accepted.
+
+Depending on your [permissions](work_with_permissions.md), you may be able to publish a translation at various stages of the process, when you add, edit, or review it.
+To do it, with the draft open in the side-by-side view or in the content editor, click **Publish**.
+
+To publish a draft that you closed earlier, open it for editing, for example, from the content item's **Versions** tab, as described in [Edit existing translations](#edit-existing-translations), and click **Publish**.
+
+!!! tip
+
+    Products don't have draft translations.
+    Product translations are published when you click **Save and close**.
+
+## Translation comparison
+
+You can compare different versions of the translations of the content item.
+
+1\. [Disable the Focus mode](../getting_started/discover_ui.md#disable-focus-mode).
+
+2\. In the left panel, go to **Content** -> **Content structure**. Then select a content item.
+
+3\. Go to **Versions** tab and click the **Version compare** icon: ![Version Compare Icon](img/version_compare_icon.png){.inline-image}.
+
+4\. In the **Comparing versions** screen, use the switcher in the top right corner, and click the split view:
+
+![View switcher](img/view_switcher.png "View switcher")
+
+5\. From the drop-downs, select two different language versions of the same content item.
+The screen refreshes to display the side by side view of its fields.
+
+![Compare translations screen](img/compare_translations.png "Compare translations screen")
+
+For more information, see [Work with versions](work_with_versions.md#compare-versions).
+
+## Manage translation services and language pairs
+
+If you have Administrator permissions, you can enable and disable translation services and assign them to language pairs.
+Enabling at least one translation service is required before the editors can use automatic translation.
+
+### Translation services
+
+To see the translation services that are available in your system, go to **Admin** -> **Languages** -> **Translation services** tab.
+
+The tab lists all translation services that have been [configured by the developer]([[= developer_doc =]]/translations_management/configure_translations_management/#configure-translation-providers).
+Each service shows its name, provider, identifier, whether it's enabled, and whether it's the default service.
+Disabled services don't appear as choices in the **Create a new translation** modal.
+
+The default service is used when no [language pair](#language-pairs) matches the source and target languages, both when an editor translates a single content item, and in [bulk translation](bulk_translations.md) jobs.
+To set a service as the default, in the **Default** column, select the option next to it.
+Only an enabled service can be the default one.
+
+!!! note "Permission to use AI actions"
+
+    AI-based translation services require that policies related to [AI actions](work_with_ai_actions.md) are assigned to user roles.
+    If an editor can't see AI-based services in the drop-down on the **Create a new translation** modal, check if the right permissions are granted in their role definition.
+
+### Language pairs
+
+To manage language pairs, go to **Admin** -> **Languages** -> **Language pairs** tab.
+
+A language pair setting decides which translation service is used by default when an editor translates from one specific language to another.
+When an editor opens the **Create a new translation** modal and selects a source and target language, a matching translation service gets pre-selected.
+If no language pair matches, the [default service](#translation-services) is pre-selected.
+The editor can override this selection.
+
+To add a language pair, click **+ Add language pair**, and then:
+
+1. Select a source language.
+2. Select one or more target languages.
+3. Select a translation service.
+4. Click **Save and close**.
+
+![Creating a language pair](img/translations_management_language_pairs.png "Creating a language pair")
+
+This creates one language pair per selected target language.
+
+!!! note "Existing language pairs"
+
+    If a language pair for a given source-to-target combination already exists, even for a disabled translation service, you cannot create another one with a different service.
+    Edit the existing language pair instead.
+    To do it, you may need to temporarily re-enable the disabled services, so that all language pairs appear on the screen.
+
+## Add website languages
+
+You can only add translations in languages that have been set up in the **Admin** panel.
+If your user [role](work_with_permissions.md) has the right permissions, you can add a new language.
+To do it, go to the **Admin** panel, open the **Languages** tab, and click **Add language**.
+
+Every new language must have a name and a language code written in the xxx-XX format, for example, eng-US, fre-FR, or nor-NO.
+After adding a language, you may have to reload the application to be able to use it.
+
+!!! note "Website configuration"
+
+    Depending on the way the website is set up, additional configuration may be necessary for the new translations to be displayed properly.
+    Contact your administrator and inform them that you need to add a new language to the website.
+
+    For example, you can only preview content items translated to languages that have a corresponding website configured in that language.
+
+    ![Preview limitation](img/translation_preview_impossible.png "Preview limitation")
+
+    For more information, see [Developer Documentation on language versions]([[= developer_doc =]]/multisite/languages/languages/).
