@@ -86,7 +86,7 @@ On the **Properties** tab, set values in the following fields:
 - **Content matching priority rules**:
     - **Select content** - first, select content visible for specific audience.
     - **Select audience** - when content is chosen, select one or more audiences to match the content.
-- **Fallback content (optional)** — This content is visible to all other audiences. Click **Select content**, browse the content, and choose the default content item to display when no priority rules are valid. If not selected, the block appears empty to all other audiences.
+- **Fallback content (optional)** — Click **Select content**, browse the content, and choose the content item to display when none of the rules match the user's audiences. If not selected, the block appears empty when no rule matches.
 
 The rules are checked in order.
 If a user belongs to multiple audiences, the first match wins.
@@ -101,6 +101,7 @@ For example, consider the following configuration:
 
 To a user who belongs to **Audience A**, **Audience B**, and **Audience C**, **Content 1** is displayed, because the block evaluates rules from top to bottom and stops at the first match.
 Even though the user also belongs to **Audience B** and **Audience C**, those rules are never evaluated in this case.
+If the user cannot access the content for the first matching rule, the block appears empty. It does not try the next matching rule or display the fallback content.
 
 You can preview the page for each of the available audiences.
 To do it:

@@ -35,6 +35,7 @@ plugins:
             'shop_administration/customer_portal.md': 'customer_management/customer_portal.md'
             'shop_administration/company_self_registration.md': 'customer_management/company_self_registration.md'
             'search.md': 'search/search_for_content.md'
+            'recommendations/raptor_integration/raptor_recommendation_blocks.md': 'personalization/recommendations/raptor_recommendation_blocks.md'
             'personalization/enabling_personalization.md': 'personalization/recommendations/raptor_recommendation_blocks.md'
             'personalization/use_cases.md': 'personalization/recommendations/raptor_recommendation_blocks.md'
             'personalization/enable_personalization.md': 'personalization/recommendations/raptor_recommendation_blocks.md'

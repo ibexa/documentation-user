@@ -12,7 +12,7 @@ By clicking the following icons, you can switch between different Page views.
 
 |Icon|Description|
 |------|-----------|
-|[Visibility button](visibility_icon.png)|Access preview of the Page for a given [audience](content_organization/classify_content.md#audiences).|
+|![Visibility button](visibility_icon.png)|Access preview of the Page for a given [audience](content_organization/classify_content.md#audiences).|
 |![Timeline button](page_builder_toolbartimelinetoggler.png)|Access the timeline to preview how the Page changes with time. You can also view the list of all upcoming scheduled events.|
 
 - When you [edit a content item](create_edit_content_items.md), click **Preview**

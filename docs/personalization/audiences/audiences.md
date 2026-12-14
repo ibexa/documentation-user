@@ -57,6 +57,7 @@ Raptor audience metadata can also include the **Size** column showing the number
 
 You can use the search bar to find an audience or audience group.
 To filter by audience group, click the arrow next to **Group** to expand the filter and select groups.
+Once your system contains audiences with Raptor metadata, you can also filter by source and tags.
 
 If Raptor isn't connected, the banner next to the search bar displays the message *Connect Raptor to unlock its audience targeting.*
 The banner reflects whether a Raptor connection is active.
