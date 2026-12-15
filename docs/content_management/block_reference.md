@@ -27,8 +27,8 @@ The following blocks are provided with a clean installation of [[= product_name 
 | Commerce        | [Orders](#orders-block)                                             | Displays a list of orders associated with a particular company or individual customer.                                |
 | Customer portal | [Sales representative](#sales-representative)                       | Loads and displays company's sales representative.                                                                    |
 | Custom          | [Custom code](#custom-code-block)                                   | Enables you to place content on your page, for example, text, links, or images, using custom HTML.                    |
-| TODO            | [[[= product_name_connect =]]](#ibexa-connect-block)                | Retrieves and displays data from an [[= product_name_connect =]] webhook.                                             |
-| TODO            | [SeenThis!](#seenthis-block)                                        | Displays video with exceeded standard video restrictions of 3.5MB.                                                    |
+|             | [[[= product_name_connect =]]](#ibexa-connect-block)                | Retrieves and displays data from an [[= product_name_connect =]] webhook.                                             |
+|             | [SeenThis!](#seenthis-block)                                        | Displays video with exceeded standard video restrictions of 3.5MB.                                                    |
 
 !!! note
 
