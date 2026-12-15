@@ -1,6 +1,5 @@
 ---
 description: Pick from a list of dynamic page blocks to create landing pages.
-edition: experience
 month_change: true
 ---
 
@@ -33,7 +32,7 @@ The following blocks are provided with a clean installation of [[= product_name 
 
 !!! note
 
-    For recommendation blocks provided by the [[= product_name_cdp_base =]] integration, see [Recommendation block reference](raptor_recommendation_blocks.md).
+    For recommendation blocks provided by the [[= product_name_cdp_base =]] integration, see [Recommendation block reference](../personalization/recommendations/raptor_recommendation_blocks.md).
 
 Page Builder has two main views that you can use while creating a page:
 
@@ -75,6 +74,44 @@ In the block configuration, on the **Design** tab, under the **View** field, you
 In the block configuration, on the **Scheduler** tab, you can set a date for the block to be revealed or hidden.
 
 ## Standard blocks
+
+### Audience targeting block
+
+The Audience targeting block displays content based on the audiences a user belongs to.
+
+On the **Properties** tab, set values in the following fields:
+
+- **Name** – Enter a name for the page block.
+- **Content matching priority rules**:
+    - **Select content** - first, select content visible for specific audience.
+    - **Select audience** - when content is chosen, select one or more audiences to match the content.
+- **Fallback content (optional)** — Click **Select content**, browse the content, and choose the content item to display when none of the rules match the user's audiences. If not selected, the block appears empty when no rule matches.
+
+The rules are checked in order.
+If a user belongs to multiple audiences, the first match wins.
+
+For example, consider the following configuration:
+
+| Audience   | Content displayed |
+|------------|-------------------|
+| Audience A | Content 1         |
+| Audience B | Content 2         |
+| Audience C | Content 3         |
+
+To a user who belongs to **Audience A**, **Audience B**, and **Audience C**, **Content 1** is displayed, because the block evaluates rules from top to bottom and stops at the first match.
+Even though the user also belongs to **Audience B** and **Audience C**, those rules are never evaluated in this case.
+If the user cannot access the content for the first matching rule, the block appears empty. It does not try the next matching rule or display the fallback content.
+
+You can preview the page for each of the available audiences.
+To do it:
+
+1. Click **Visibility** in the top bar of Page Builder to open the *Audiences* screen.
+2. Select **Anonymous user (Default)** or **Defined** to choose defined audiences.
+   Use the search bar or expand the **Group** filter to find audiences.
+3. Select an audience to preview the page for it.
+   Use **Clear** at the top to clear the selection.
+4. Click **Save and close** to apply the preview, or **Discard** to return without applying the changes.
+   ![Visibility](../personalization/img/visibility_page_builder.png)
 
 ### Banner block
 
@@ -241,7 +278,7 @@ Integration with [SeenThis!](https://seenthis.co/) service. SeenThis! block prov
 
 !!! note
 
-    This page block is in an opt-in bundle, to use it, install `ibexa/connector-seenthis` bundle first.
+    This page block requires the SeenThis! connector [add-on]([[= developer_doc =]]/ibexa_products/cohesivo_products/#add-ons).
 
 On the **Properties** tab, set values in the following fields:
 
@@ -260,33 +297,6 @@ On the **Properties** tab, set values in the following fields:
 !!! note
 
     SeenThis! technology might be blocked by some ad blocker solutions. If you can't see the block once configured, check the ad blocker configuration.
-
-### Audience targeting block
-
-Targeting block provides recommendation of content based on users related to the configured segments.
-
-On the **Properties** tab, set values in the following fields:
-
-- **Name** – Enter a name for the page block.
-- **Select default content** — Click **Select content**, browse the content, and choose the default content item to display when no priority rules are valid.
-- **Setup segment and content matching priority rules** — Select a segment group and a segment, then click **Select content** and navigate to the content item that you want to display for the selected group.
-
-The rules are checked in order, so when a user belongs to more than one segment, the first rule applies.
-
-For example, consider the following configuration:
-
-| Segment   | Content displayed |
-|-----------|-------------------|
-| Segment A | Content 1         |
-| Segment B | Content 2         |
-| Segment C | Content 3         |
-
-To a user who belongs to **Segment A**, **Segment B**, and **Segment C**, **Content 1** is displayed, because the block evaluates rules from top to bottom and stops at the first match.
-Even though the user also belongs to **Segment B** and **Segment C**, those rules are never evaluated in this case.
-
-You can preview the page for each of the available segments:
-
-![Previewing page for a given segment](img/page_builder_segment_preview.png)
 
 ### Text block
 
@@ -318,4 +328,4 @@ On the **Properties** tab you can preview the selected video before adding it to
 ## Recommendation blocks
 
 One of the elements of the [[= product_name_cdp_base =]] integration is the addition of recommendation blocks.
-For more information, see [Recommendation block reference](raptor_recommendation_blocks.md).
+For more information, see [Recommendation block reference](../personalization/recommendations/raptor_recommendation_blocks.md).
