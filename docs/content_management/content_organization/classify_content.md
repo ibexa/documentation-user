@@ -61,7 +61,7 @@ With [audiences](../../personalization/audiences/audiences.md) you can target co
 Although audiences aren't designed to classify content, they can sometimes function that way, even though their actual role is to target users, not control content access.
 
 You can use them to display different content to different page visitors.
-To do it, use the [Audience targeting block](../../personalization/audiences/audience_targeting_block.md).
+To do it, use the [Audience targeting block](audience_targeting_block.md).
 
 You can create and configure audiences and audience groups in the **Audiences** section of the **Personalization** tab in the main menu.
 
