@@ -23,9 +23,11 @@ D\. **Context** drop-down list that changes the [website that you work with](#co
 
 ![Top bar with the Context drop-down list](img/top_bar.png "Top bar with the Context drop-down list")
 
-E\. [Notification](notifications.md) icon that informs you about incoming assignments or requests, for example, when another user invites you to preview their work or when items are assigned for [your review](../content_management/workflow_management/editorial_workflow.md#review-queue)
+F\. **Ask AI** button that opens the chat with the AI assistant
 
-F\. App switcher which includes links to official websites of the QNTM group ecosystem companies, world-class ad-tech and mar-tech solution providers
+G\. [Notification](notifications.md) icon that informs you about incoming assignments or requests, for example, when another user invites you to preview their work or when items are assigned for [your review](../content_management/workflow_management/editorial_workflow.md#review-queue)
+
+H\. App switcher which includes links to official websites of the QNTM group ecosystem companies, world-class ad-tech and mar-tech solution providers
 
 ![App switcher](img/app_switcher.png "App switcher")
 
@@ -52,6 +54,8 @@ It's the default dashboard and contains selected blocks.
 
 You can customize the dashboard by changing the blocks and the layout.
 For more information, see [Work with dashboard](work_with_dashboard.md).
+
+In the down right corner you can see **Ask AI** button that also opens the chat with the AI assistant.
 
 ## Main menu
 
