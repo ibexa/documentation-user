@@ -13,7 +13,7 @@ To do it, fill in all the necessary information, choose the attributes that you 
 
 Below you can see an example of URL alias name pattern:
 
-![URL attributes](url_attributes.png "URL attributes")
+![URL attributes](img/url_attributes.png "URL attributes")
 
 Now, you can see new URL alias name pattern in the product type's view.
 
@@ -53,24 +53,24 @@ It improves the user experience - you can understand what the product is about b
 
 To do it, follow the steps:
 
-1\. In the left panel, go to **Product catalog** -> **Products**.
+1\. In the left panel, go to **Products** -> **All products**.
 
 2\. Choose a product from the list.
 
 3\. Click on **URL** tab in the product's view. Here you can see both custom URL aliases and system URL.
 
-![URL tab](url_tab.png "URL tab")
+![URL tab](img/url_tab.png "URL tab")
 
 4\. Click **Add new** button.
 
 5\. Provide custom URL in "URL" field and set up all necessary settings.
 
-![Creating a custom URL](create_custom_url.png "Creating a custom URL")
+![Creating a custom URL](img/create_custom_url.png "Creating a custom URL")
 
 6\. Click **Create**.
 
 Now, in the **URL** tab in the product's view, you can see new custom URL for the product.
 
-![Custom URL](custom_url.png "Custom URL")
+![Custom URL](img/custom_url.png "Custom URL")
 
 You can manage all the product URLs, both system and custom ones: create new and edit or delete existing ones.

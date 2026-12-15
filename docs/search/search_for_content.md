@@ -31,6 +31,15 @@ If you misspell a search phrase, the search engine suggests a related, accurate 
 
 ![Spell checking](img/spell_checking.png)
 
+!!! note
+
+    Both suggestions and spellcheck features are supported only by Solr/Elasticsearch.
+    This requires additional configuration.
+    For more information, see Developer documentation:
+    - [Elasticsearch engine configuration]([[= developer_doc =]]/search/search_engines/elasticsearch/configure_elasticsearch)
+    - [Solr engine configuration]([[= developer_doc =]]/search/search_engines/solr_search_engine/configure_solr)
+    - [Configure spellcheck]([[= developer_doc =]]/search/search_engines/solr_search_engine/install_solr/#configure-spellcheck)
+
 ## Filtered search
 
 Filtered search allows you to filter by:

@@ -14,6 +14,8 @@ To add assets to a product, in the product's **Assets** tab browse or drag and d
 You can assign assets to product variants by placing them in a collection.
 A collection corresponds to specific values of attributes and is automatically assigned to the variant or variants that have these attribute values.
 
+![Create new collection](img/create_new_collection.png "Creating a new collection")
+
 For example, a "desk" product can have multiple images as assets.
 You can group them into collections for specific desktop and frame colors, corresponding to variants.
 

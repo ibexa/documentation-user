@@ -50,17 +50,22 @@ When you edit the image asset, you can edit the image itself by using the Image 
 
 Image Editor is available whenever you see the **Edit** icon on the preview.
 
-![Image Editor icon](image_editor_icon.png)
+![Image Editor icon](img/image_editor_icon.png)
 
 #### Flip
 
 With the Flip feature you mirror the image along a horizontal or vertical axis.
 Click either the **Horizontal** or **Vertical** button to flip an image.
 
+![Image - flip](img/image_flip.png)
+
 #### Crop
 
 With the Crop feature you can cut the image down to a desired aspect ratio and dimensions.
-You can either choose one of the preset aspect ratio options (square, vertical or horizontal rectangle, or widescreen), or click **Custom**.
+You can either choose one of the preset aspect ratio options or click **Custom**.
+You can also adjust the crop size by entering the height and width values.
+
+![Image - flip](img/image_crop.png)
 
 After you choose an aspect ratio, a grid appears on the preview.
 You can then resize the grid to mark an area of the image that you want to be visible.
@@ -94,8 +99,8 @@ Click the **X** icon to restore the original position of the target.
 Click the left or right arrow button to undo or redo the most recent change.
 Click **Reset image** to restore the original appearance of the image.
 
-![Image Editor: Undo](image_editor_undo.png)
+![Image Editor: Undo](img/image_editor_undo.png)
 
 #### Save changes
 
-Click **Save** to apply your edits to the original image and exit the Image Editor screen.
+Click **Save and close** to apply your edits to the original image and exit the Image Editor screen.

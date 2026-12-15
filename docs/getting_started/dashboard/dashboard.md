@@ -18,8 +18,6 @@ By default, the dashboard contains the following blocks:
 - [My content](dashboard_block_reference.md#my-content-block)
 - [Common content](dashboard_block_reference.md#common-content-block)
 
-![Dashboard](dashboard.png "Default dashboard")
-
 You can return to the **Dashboard** screen from any other page by clicking the [[= product_name =]] logo on the left of the top bar, or the home icon in the main menu.
 
 ![Dashboard icon](dashboard_icon.png)

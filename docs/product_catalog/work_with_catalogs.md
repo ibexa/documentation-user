@@ -18,7 +18,7 @@ They're specific to each of your websites or storefronts, which means that they 
 
 To create a catalog:
 
-1. In the left panel, go to **Product catalog** -> **Catalogs** and click **Create**.
+1. In the left panel, go to **Products** -> **Catalogs** and click **Create**.
 2. Enter the name and identifier for the catalog.
 3. Select filters that decide which products are included in the catalog.
 4. Click **Create**.

@@ -39,7 +39,7 @@ Each activity log entry shows:
 Depending on the system configuration, activity logs may also be shown:
 
 - on the dashboard with the [Recent activity block](dashboard_block_reference.md#recent-activity-block)
-- within the [user profile](get_started.md#view-and-edit-user-profile)
+- within the [user profile](get_started.md#view-and-edit-user-settings)
 
 ## Filter activities
 

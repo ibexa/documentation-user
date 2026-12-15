@@ -71,8 +71,6 @@ Expand the **Select blocks** section and select page blocks that you want to be 
 
 Now, only selected page blocks are available in the edit mode.
 
-![Page blocks menu](img/page_blocks_toolbar_selected_blocks.png "Page blocks menu")
-
 !!! caution
 
     When you deselect blocks, any related blocks that are included in the page hide as well.
@@ -99,7 +97,7 @@ To do it, in the **Select Editor launch mode** section, select one of the availa
 
 When you add or modify a **[Content relation](create_edit_content_items.md#relation_field)** or **Content relation (multiple)** field in a content type, you can decide:
 
-- which content tree location opens in the [content browser](discover_ui.md#content-browser) when the user browses to a related content item
+- which content tree location opens in the [content browser](../getting_started/discover_ui.md#content-browser) when the user browses to a related content item
 - whether relations can be to content items of a specific type only, or any content type
 
 ### Relation starting location

@@ -12,15 +12,15 @@ Store visitors can use them to filter and search for products.
 Attribute types define what type of information you can store in an attribute.
 Available attribute types are:
 
-- Checkbox - represents a Boolean value
-- Date and time - represents a timestamp
-- Color - presented as a hex value
-- Float - represents a number with fractions
-- Integer - represents a number without fractions (a whole number)
-- Measurement (range) - measurement with a given unit and minimum/maximum values selectable per product type
-- Measurement (single) - measurement with a single value in given unit
-- Selection - one of a list of customizable options
-- Symbol - value of product's symbol attribute
+- **Checkbox** - represents a Boolean value
+- **Date and time**- represents a timestamp
+- **Color** - presented as a hex value
+- **Float** - represents a number with fractions
+- **Integer** - represents a number without fractions (a whole number)
+- **Measurement (range)** - measurement with a given unit and minimum/maximum values selectable per product type
+- **Measurement (single)** - measurement with a single value in given unit
+- **Selection** - one of a list of customizable options
+- **Symbol** - value of product's symbol attribute
 
 If the default list of attributes is not sufficient, ask your development team to [create a custom attribute type]([[= developer_doc =]]/product_catalog/create_custom_attribute_type/).
 
@@ -35,7 +35,7 @@ If the default list of attributes is not sufficient, ask your development team t
 Before you can proceed with creating attributes, you must first create at least one attribute group.
 With groups, you can organize attributes based on attribute type ("Physical", "Abstract"), product type ("Hardware", "Software'), or other criteria.
 
-1\. In the left panel, click **Product catalog** -> **Attribute groups** and click **Create**.
+1\. In the left panel, click **Products** -> **Attribute groups** and click **Create**.
 
 2\. Fill in basic attribute name information: name and identifier.
 
@@ -45,7 +45,7 @@ Each identifier must be unique. It can have up to 64 characters and contain only
 
 ## Create attributes
 
-1\. In the left panel, click **Product catalog** -> **Attributes** and click **Create**.
+1\. In the left panel, click **Products** -> **Attributes** and click **Create**.
 
 ![Create new attribute](img/create_new_attribute.png "Create new attribute")
 
