@@ -7,28 +7,28 @@ month_change: true
 
 The following blocks are provided with a clean installation of [[= product_name =]]:
 
-| Category        | Block                                                               | Description                                                                                                           |
-|-----------------|---------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
-| Content         | [Audience targeting](#audience-targeting-block)                     | Embeds an content item based on the [segment](content_organization/classify_content.md#segments) the user belongs to. |
-| Content         | [Content list](#content-list-block)                                 | Displays content items of a chosen content type (or types) that are contained in a selected folder.                   |
-| Content         | [Banner](#banner-block)                                             | Displays an image content item with a URL attached to it.                                                             |
-| Content         | [Content collection](#content-collection-block)                     | Displays a set of content items you select manually from the content structure.                                       |
-| Content         | [Content embed](#content-embed-block)                               | Embeds a content item of any content type on the page.                                                                |
-| Content         | [Gallery](#gallery-block)                                           | Displays all images contained in a selected folder.                                                                   |
-| Content         | [Video](#video-block)                                               | Embeds a video into the page with standard playback controls.                                                         |
-| Content         | [RSS feed](#rss-feed-block)                                         | Loads and displays news from RSS feeds (channels).                                                                    |
-| Content         | [Content scheduler](schedule_publishing.md#content-scheduler-block) | Displays content items at a pre-defined time.                                                                         |
-| Content         | [Text](#text-block)                                                 | Enables you to add to the page a Rich Text block.                                                                     |
-| Data collection | [Form](#form-block)                                                 | Embeds a Form content item that you select from the content structure.                                                |
-| Data collection | [Campaign](#campaign-block)                                         | Displays a campaign selected from [[= product_name_engage =]].                                                        |
-| Products        | [Product catalog](#product-catalog-block)                           | Displays products from a specific catalog to a selected customer group.                                               |
-| Products        | [Product collection](#product-collection-block)                     | Displays a list of specifically selected products.                                                                    |
-| Products        | [Product embed](#product-embed)                                     | Displays a specific product.                                                                                          |
-| Commerce        | [Orders](#orders-block)                                             | Displays a list of orders associated with a particular company or individual customer.                                |
-| Customer portal | [Sales representative](#sales-representative)                       | Loads and displays company's sales representative.                                                                    |
-| Custom          | [Custom code](#custom-code-block)                                   | Enables you to place content on your page, for example, text, links, or images, using custom HTML.                    |
-|             | [[[= product_name_connect =]]](#ibexa-connect-block)                | Retrieves and displays data from an [[= product_name_connect =]] webhook.                                             |
-|             | [SeenThis!](#seenthis-block)                                        | Displays video with exceeded standard video restrictions of 3.5MB.                                                    |
+| Category        | Block                                                               | Description                                                                                         |
+|-----------------|---------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| Content         | [Audience targeting](#audience-targeting-block)                     | Embeds an content item based on the [audience](classify_content.md#audiences) the user belongs to.  |
+| Content         | [Content list](#content-list-block)                                 | Displays content items of a chosen content type (or types) that are contained in a selected folder. |
+| Content         | [Banner](#banner-block)                                             | Displays an image content item with a URL attached to it.                                           |
+| Content         | [Content collection](#content-collection-block)                     | Displays a set of content items you select manually from the content structure.                     |
+| Content         | [Content embed](#content-embed-block)                               | Embeds a content item of any content type on the page.                                              |
+| Content         | [Gallery](#gallery-block)                                           | Displays all images contained in a selected folder.                                                 |
+| Content         | [Video](#video-block)                                               | Embeds a video into the page with standard playback controls.                                       |
+| Content         | [RSS feed](#rss-feed-block)                                         | Loads and displays news from RSS feeds (channels).                                                  |
+| Content         | [Content scheduler](schedule_publishing.md#content-scheduler-block) | Displays content items at a pre-defined time.                                                       |
+| Content         | [Text](#text-block)                                                 | Enables you to add to the page a Rich Text block.                                                   |
+| Data collection | [Form](#form-block)                                                 | Embeds a Form content item that you select from the content structure.                              |
+| Data collection | [Campaign](#campaign-block)                                         | Displays a campaign selected from [[= product_name_engage =]].                                      |
+| Products        | [Product catalog](#product-catalog-block)                           | Displays products from a specific catalog to a selected customer group.                             |
+| Products        | [Product collection](#product-collection-block)                     | Displays a list of specifically selected products.                                                  |
+| Products        | [Product embed](#product-embed)                                     | Displays a specific product.                                                                        |
+| Commerce        | [Orders](#orders-block)                                             | Displays a list of orders associated with a particular company or individual customer.              |
+| Customer portal | [Sales representative](#sales-representative)                       | Loads and displays company's sales representative.                                                  |
+| Custom          | [Custom code](#custom-code-block)                                   | Enables you to place content on your page, for example, text, links, or images, using custom HTML.  |
+|                 | [[[= product_name_connect =]]](#ibexa-connect-block)                | Retrieves and displays data from an [[= product_name_connect =]] webhook.                           |
+|                 | [SeenThis!](#seenthis-block)                                        | Displays video with exceeded standard video restrictions of 3.5MB.                                  |
 
 !!! note
 
