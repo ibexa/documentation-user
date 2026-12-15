@@ -73,7 +73,7 @@ The following table presents buttons and provides a short description of their f
 |------|-----------|
 |![Fields button](page_builder_toolbar_editpreview.png)|Edit main details of the page, like title and description.|
 |![Switch layouts](page_builder_toolbar_switch_layout.png)|Switch between page layouts.|
-|![Preview segments](page_builder_toolbar_preview_segment.png)|Access preview of the page for a given segment.|
+|![Preview audiences](page_builder_toolbar_preview_segment.png)|Access preview of the page for a given audience.|
 |![Timeline button](page_builder_toolbartimelinetoggler.png)|Access the timeline to preview how the page changes with time. You can also view the list of all upcoming scheduled events.|
 |![View toggler](page_builder_toolbar_devicestoggler.png)|Toggle through to see how the page is rendered on different devices.|
 |![Page blocks toolbox](page_builder_toolboxelements.png)|Move Page blocks / Structure view toolbox to the other side of the screen.|
@@ -104,7 +104,7 @@ To do it, click **Switch layouts** button.
 
 ### Add blocks
 
-In Page Builder you can access a toolbox of **Page blocks** — a set of blocks of content that you can add to the zones of the page.
+In Page Builder you can access a toolbox of categorized **Page blocks** — a set of blocks of content that you can add to the zones of the page.
 Each block is unique in its function and enables you to customize the content appearing on the page.
 
 Add a block by dragging it from the toolbox to an empty place on a zone.
@@ -132,11 +132,11 @@ First, access your user settings on the right side of the top bar:
 
 ![User settings](img/user_settings.png "User settings")
 
-Then, go to **My preferences** tab, **Edit** section.
+Then, go to **Preferences** tab, **Content authoring** section.
 Here, you can find `Automatically open block settings in builder` setting, which, by default, is set up to `enabled` value.
 To change this behavior, click on **Edit** icon, find the setting, and change its value to `disabled`.
 
-![User settings - blocks](img/user_settings_blocks.png "User settings - blocks settings")
+![User settings - blocks](img/user_settings_blocks.png "User settings > Preferences > Content authoring > Edit")
 
 [[= product_name =]] comes with a set of ready-to-use page blocks,
 but [developers can add their own]([[= developer_doc =]]/content_management/pages/create_custom_page_block/).
@@ -147,7 +147,7 @@ For a list of blocks available out of the box, see [Block reference](block_refer
 
     Before you add a block that involves products, product types, or product categories, make sure your that your [user role](../permission_management/permissions_and_users.md) has the `Product/View` and `Product type/View` permission.
 
-    Before you add a [recommendation block](raptor_recommendation_blocks.md), make sure that the [[= product_name_cdp_base =]] integration is properly [configured]([[= developer_doc =]]/recommendations/raptor_integration/connector_installation_configuration/).
+    Before you add a [recommendation block](../personalization/recommendations/raptor_recommendation_blocks.md), make sure that the [[= product_name_cdp_base =]] integration is properly [configured]([[= developer_doc =]]/recommendations/raptor_integration/connector_installation_configuration/).
 
 You can work with the block, for example, duplicate it, change its position, or delete it.
 Hover over the block and the toolbar appears.
@@ -160,10 +160,11 @@ The following actions are available:
 - Move up block - allows you to change position of the block on the page by moving it up
 - Move down block - allows you to change position of the block on the page by moving it down
 - Block settings - allows you to access properties window
-- Copy - allows you to reuse a configured block across pages by using the Clipboard section.
-- Duplicate - duplicates existing block with its settings
-- Refresh - refreshes preview of the block
-- Delete - deletes existing block
+- Three dot menu:
+    - Copy - allows you to reuse a configured block across pages by using the Clipboard section.
+    - Duplicate - duplicates existing block with its settings
+    - Refresh - refreshes preview of the block
+    - Delete - deletes existing block
 
 ![Block window - size adjustment](img/block_window_size_adjust.png "Block window - size adjustment")
 
@@ -237,7 +238,7 @@ This function is available for following blocks:
 - Embed
 - Gallery
 - Product collection
-- Targeting
+- Audience targeting
 - Text
 
 ##### Distraction free mode

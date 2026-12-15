@@ -106,9 +106,12 @@ nav:
         - Discounts:
             - Discounts: commerce/discounts/discounts.md
             - Work with discounts: commerce/discounts/work_with_discounts.md
-    - Recommendations:
-        - Raptor integration:
-            - Recommendation blocks: recommendations/raptor_integration/raptor_recommendation_blocks.md
+    - Personalization:
+        - Audiences:
+            - Audiences: personalization/audiences/audiences.md
+            - Audience targeting block: personalization/audiences/audience_targeting_block.md
+        - Recommendations:
+            - Recommendation blocks: personalization/recommendations/raptor_recommendation_blocks.md
     - Engagement:
         - Qualifio integration: engagement/engagement.md
     - Customer management:
@@ -124,7 +127,7 @@ nav:
             - Brand context: website_organization/brand_context.md
             - Work with brand contexts: website_organization/work_with_brand_contexts.md
             - Work with brand context attributes: website_organization/work_with_brand_context_attributes.md
-    - Permissions and users: 
+    - Permissions and users:
         - Permission system: permission_management/permission_system.md
         - Work with permissions: permission_management/work_with_permissions.md
         - Manage users: user_management/manage_users.md

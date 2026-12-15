@@ -7,32 +7,32 @@ month_change: true
 
 The following blocks are provided with a clean installation of [[= product_name =]]:
 
-|Block|Description|
-|-----|-----------|
-|[Banner](#banner-block)|Displays an image content item with a URL attached to it.|
-|[Campaign](#campaign-block)|Displays a campaign selected from [[= product_name_engage =]].|
-|[Catalog](#catalog-block)|Displays products from a specific catalog to a selected customer group.|
-|[Code](#code-block)|Enables you to place content on your page, for example, text, links, or images, using custom HTML.|
-|[Collection](#collection-block)|Displays a set of content items you select manually from the content structure. |
-|[Content List](#content-list-block)|Displays content items of a chosen content type (or types) that are contained in a selected folder. |
-|[Content Scheduler](schedule_publishing.md#content-scheduler-block)|Displays content items at a pre-defined time. |
-|[Embed](#embed-block)|Embeds a content item of any content type on the page. |
-|[Form](#form-block)|Embeds a Form content item that you select from the content structure. |
-|[Gallery](#gallery-block)|Displays all images contained in a selected folder. |
-|[[[= product_name_connect =]]](#ibexa-connect-block)|Retrieves and displays data from an [[= product_name_connect =]] webhook. |
-|[Orders](#orders-block)|Displays a list of orders associated with a particular company or individual customer. |
-|[Product collection](#product-collection-block)|Displays a list of specifically selected products.|
-|[Product embed](#product-embed)|Displays a specific product.|
-|[RSS](#rss-block)|Loads and displays news from RSS feeds (channels). |
-|[Sales representative](#sales-representative)|Loads and displays company's sales representative.|
-|[SeenThis!](#seenthis-block)|Displays video with exceeded standard video restrictions of 3.5MB.|
-|[Targeting](#targeting-block)|Embeds an content item based on the [segment](content_organization/classify_content.md#segments) the user belongs to. |
-|[Text](#text-block)|Enables you to add to the page a Rich Text block. |
-|[Video](#video-block)|Embeds a video into the page with standard playback controls. |
+| Category        | Block                                                               | Description                                                                                         |
+|-----------------|---------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|
+| Content         | [Audience targeting](#audience-targeting-block)                     | Embeds an content item based on the [audience](classify_content.md#audiences) the user belongs to.  |
+| Content         | [Content list](#content-list-block)                                 | Displays content items of a chosen content type (or types) that are contained in a selected folder. |
+| Content         | [Banner](#banner-block)                                             | Displays an image content item with a URL attached to it.                                           |
+| Content         | [Content collection](#content-collection-block)                     | Displays a set of content items you select manually from the content structure.                     |
+| Content         | [Content embed](#content-embed-block)                               | Embeds a content item of any content type on the page.                                              |
+| Content         | [Gallery](#gallery-block)                                           | Displays all images contained in a selected folder.                                                 |
+| Content         | [Video](#video-block)                                               | Embeds a video into the page with standard playback controls.                                       |
+| Content         | [RSS feed](#rss-feed-block)                                         | Loads and displays news from RSS feeds (channels).                                                  |
+| Content         | [Content scheduler](schedule_publishing.md#content-scheduler-block) | Displays content items at a pre-defined time.                                                       |
+| Content         | [Text](#text-block)                                                 | Enables you to add to the page a Rich Text block.                                                   |
+| Data collection | [Form](#form-block)                                                 | Embeds a Form content item that you select from the content structure.                              |
+| Data collection | [Campaign](#campaign-block)                                         | Displays a campaign selected from [[= product_name_engage =]].                                      |
+| Products        | [Product catalog](#product-catalog-block)                           | Displays products from a specific catalog to a selected customer group.                             |
+| Products        | [Product collection](#product-collection-block)                     | Displays a list of specifically selected products.                                                  |
+| Products        | [Product embed](#product-embed)                                     | Displays a specific product.                                                                        |
+| Commerce        | [Orders](#orders-block)                                             | Displays a list of orders associated with a particular company or individual customer.              |
+| Customer portal | [Sales representative](#sales-representative)                       | Loads and displays company's sales representative.                                                  |
+| Custom          | [Custom code](#custom-code-block)                                   | Enables you to place content on your page, for example, text, links, or images, using custom HTML.  |
+|                 | [[[= product_name_connect =]]](#ibexa-connect-block)                | Retrieves and displays data from an [[= product_name_connect =]] webhook.                           |
+|                 | [SeenThis!](#seenthis-block)                                        | Displays video with exceeded standard video restrictions of 3.5MB.                                  |
 
 !!! note
 
-    For recommendation blocks provided by the [[= product_name_cdp_base =]] integration, see [Recommendation block reference](raptor_recommendation_blocks.md).
+    For recommendation blocks provided by the [[= product_name_cdp_base =]] integration, see [Recommendation block reference](../personalization/recommendations/raptor_recommendation_blocks.md).
 
 Page Builder has two main views that you can use while creating a page:
 
@@ -75,6 +75,44 @@ In the block configuration, on the **Scheduler** tab, you can set a date for the
 
 ## Standard blocks
 
+### Audience targeting block
+
+The Audience targeting block displays content based on the audiences a user belongs to.
+
+On the **Properties** tab, set values in the following fields:
+
+- **Name** – Enter a name for the page block.
+- **Content matching priority rules**:
+    - **Select content** - first, select content visible for specific audience.
+    - **Select audience** - when content is chosen, select one or more audiences to match the content.
+- **Fallback content (optional)** — Click **Select content**, browse the content, and choose the content item to display when none of the rules match the user's audiences. If not selected, the block appears empty when no rule matches.
+
+The rules are checked in order.
+If a user belongs to multiple audiences, the first match wins.
+
+For example, consider the following configuration:
+
+| Audience   | Content displayed |
+|------------|-------------------|
+| Audience A | Content 1         |
+| Audience B | Content 2         |
+| Audience C | Content 3         |
+
+To a user who belongs to **Audience A**, **Audience B**, and **Audience C**, **Content 1** is displayed, because the block evaluates rules from top to bottom and stops at the first match.
+Even though the user also belongs to **Audience B** and **Audience C**, those rules are never evaluated in this case.
+If the user cannot access the content for the first matching rule, the block appears empty. It does not try the next matching rule or display the fallback content.
+
+You can preview the page for each of the available audiences.
+To do it:
+
+1. Click **Visibility** in the top bar of Page Builder to open the *Audiences* screen.
+2. Select **Anonymous user (Default)** or **Defined** to choose defined audiences.
+   Use the search bar or expand the **Group** filter to find audiences.
+3. Select an audience to preview the page for it.
+   Use **Clear** at the top to clear the selection.
+4. Click **Save and close** to apply the preview, or **Discard** to return without applying the changes.
+   ![Visibility](../personalization/img/visibility_page_builder.png)
+
 ### Banner block
 
 The banner block showcases an image linked to a specific URL.
@@ -93,7 +131,7 @@ On the **Properties** tab, set values in the following fields:
 - **Name** – Enter a name for the campaign.
 - **Campaign** – Select a campaign that you want to display on the page. The list contains only those campaigns from your Qualifio account, which are active or scheduled to launch in the future.
 
-### Catalog block
+### Product catalog block
 
 Shows products from a chosen catalog tailored for a particular group of customers, ensuring a personalized browsing experience.
 
@@ -108,7 +146,7 @@ On the **Properties** tab, set values in the following fields:
 
 On the **Design** tab, in the **View** field, select the layout to be used to present a list of products and submit your changes.
 
-### Code block
+### Custom code block
 
 Enables you to use custom HTML to add customized text, links, images, and more to your page.
 On the **Properties** tab, set values in the following fields:
@@ -116,7 +154,7 @@ On the **Properties** tab, set values in the following fields:
 - **Name** — Enter a name for the page block.
 - **Content** — Enter the HTML code for the content you want to display.
 
-### Collection block
+### Content collection block
 
 Displays a collection of content items manually selected from the content structure, allowing you to feature specific content for promotional campaigns or highlight essential information on your website.
 On the **Properties** tab, set values in the following fields:
@@ -127,7 +165,7 @@ On the **Properties** tab, set values in the following fields:
 All selected content items appear in the **Selected items** box at the bottom of the window.
 When done selecting, click **Confirm**.
 
-### Content List block
+### Content list block
 
 Displays content items of specified content type from a selected folder, simplifying access to categorized information or targeted content presentation on your site.
 On the **Properties** tab, set values in the following fields:
@@ -137,7 +175,7 @@ On the **Properties** tab, set values in the following fields:
 - **Limit** — Set the number of products to be displayed.
 - **Content types to be displayed** — Select content type(s) to be displayed.
 
-### Embed block
+### Content embed block
 
 Place any content item directly on the page. This function works across all content types seamlessly.
 On the **Properties** tab, set values in the following fields:
@@ -214,7 +252,7 @@ On the **Properties** tab, set values in the following fields:
 - **Name** – Enter a name for the page block.
 - **Product code** — Enter the product code and click **Add** or click **Select products**. Then, select a single product, and click **Confirm**.
 
-### RSS block
+### RSS feed block
 
 Imports and showcases news content from RSS feeds (channels), helping users stay informed with the latest updates and diverse news sources.
 On the **Properties** tab, set values in the following fields:
@@ -260,33 +298,6 @@ On the **Properties** tab, set values in the following fields:
 
     SeenThis! technology might be blocked by some ad blocker solutions. If you can't see the block once configured, check the ad blocker configuration.
 
-### Targeting block
-
-Targeting block provides recommendation of content based on users related to the configured segments.
-
-On the **Properties** tab, set values in the following fields:
-
-- **Name** – Enter a name for the page block.
-- **Select default content** — Click **Select content**, browse the content, and choose the default content item to display when no priority rules are valid.
-- **Setup segment and content matching priority rules** — Select a segment group and a segment, then click **Select content** and navigate to the content item that you want to display for the selected group.
-
-The rules are checked in order, so when a user belongs to more than one segment, the first rule applies.
-
-For example, consider the following configuration:
-
-| Segment   | Content displayed |
-|-----------|-------------------|
-| Segment A | Content 1         |
-| Segment B | Content 2         |
-| Segment C | Content 3         |
-
-To a user who belongs to **Segment A**, **Segment B**, and **Segment C**, **Content 1** is displayed, because the block evaluates rules from top to bottom and stops at the first match.
-Even though the user also belongs to **Segment B** and **Segment C**, those rules are never evaluated in this case.
-
-You can preview the page for each of the available segments:
-
-![Previewing page for a given segment](img/page_builder_segment_preview.png)
-
 ### Text block
 
 Adds a Rich Text block to the page.
@@ -317,4 +328,4 @@ On the **Properties** tab you can preview the selected video before adding it to
 ## Recommendation blocks
 
 One of the elements of the [[= product_name_cdp_base =]] integration is the addition of recommendation blocks.
-For more information, see [Recommendation block reference](raptor_recommendation_blocks.md).
+For more information, see [Recommendation block reference](../personalization/recommendations/raptor_recommendation_blocks.md).
