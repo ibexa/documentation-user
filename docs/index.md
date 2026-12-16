@@ -89,11 +89,11 @@
         <div class="col-12">
             <div class="notification notification--latest-release" id="tile2">
                 <div class="notification__content">
-                    <h2>The latest release is [[= latest_tag_5_0 =]]</h2>
+                    <h2>The latest release is [[= latest_tag_6_0 =]]</h2>
                     <div>The latest version of Cohesivo is [[= latest_tag_6_0 =]]. Take advantage of the newest features and enhancements.</div>
                 </div>
                 <div class="notification__cta">
-                    <a href="https://doc.ibexa.co/en/latest/release_notes/ibexa_dxp_v5.0/">Release notes</a>
+                    <a href="https://doc.ibexa.co/en/6.0/release_notes/cohesivo_v6.0/">Release notes</a>
                 </div>
                 <div class="notification__image">
                     <img src="images/notification-latest-release.svg" alt="The latest release" />
@@ -106,7 +106,7 @@
             <div class="accordion">
                 <details>
                     <summary>
-                        <h2>Notable changes in v5.0</h2>
+                        <h2>Notable changes in v6.0</h2>
                         <div class="accordion__toggler">
                             <svg><use xlink:href="images/icons.svg#toggler" /></svg>
                         </div>
@@ -114,16 +114,16 @@
                     <div class="row">
                         <div class="col-12 col-lg-6 col-fhd-3">
                             <ul>
-                                <li><a href="https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp_v5.0/#ai-actions">AI Actions</a></li>
-                                <li><a href="https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp_v5.0/#discounts">Discounts</a></li>
-                                <li><a href="https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp_v5.0/#software-architecture-upgrades">Tech stack upgrades</a></li>
+                                <li><a href="https://doc.ibexa.co/en/6.0/release_notes/cohesivo_v6.0/#translations-hub">Translations hub</a></li>
+                                <li><a href="https://doc.ibexa.co/en/6.0/release_notes/cohesivo_v6.0/#brand-context">Brand context</a></li>
+                                <li><a href="https://doc.ibexa.co/en/6.0/release_notes/cohesivo_v6.0/#data-intelligence-layer">Data Intelligence Layer</a></li>
                             </ul>
                         </div>
                         <div class="col-12 col-lg-6 col-fhd-3">
                             <ul>
-                                <li><a href="https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp_v5.0/#date-and-time-attribute">Date and time attribute for product catalog</a></li>
-                                <li><a href="https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp_v5.0/#symbol-attribute">Symbol attribute for product catalog</a></li>
-                                <li><a href="https://doc.ibexa.co/en/5.0/release_notes/ibexa_dxp_v5.0/#developer-experience">Developer experience improvements</a></li>
+                                <li><a href="https://doc.ibexa.co/en/6.0/release_notes/cohesivo_v6.0/#audience-based-personalization-with-raptor-cdp">Audience-based personalization</a></li>
+                                <li><a href="https://doc.ibexa.co/en/6.0/release_notes/cohesivo_v6.0/#headless-page-builder">Headless Page Builder</a></li>
+                                <li><a href="https://doc.ibexa.co/en/6.0/release_notes/cohesivo_v6.0/#no-limit-on-the-number-of-languages">No limit on the number of languages</a></li>
                             </ul>
                         </div>
                     </div>
